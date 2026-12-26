@@ -1,24 +1,54 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Podcasts</title><link>https://github.io/tm-b/liveboat</link><description></description><item><title>Christian Atheism? | Fr. John Behr</title><link>https://www.youtube.com/shorts/FfDK8nOSA1Y</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/FfDK8nOSA1Y?version=3" length="" type=""/><pubDate>Fri, 5 Jun 2026 21:00:33 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[Most atheists are rejecting a God Fr. John Behr wouldn't believe in either.
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Podcasts</title><link>https://tm-b.github.io/liveboat</link><description></description><item><title>MindQuest 1996: Diet and Disease | Closer To Truth Prequel (never broadcast until now)</title><link>https://www.youtube.com/watch?v=FHgI0PjVQzY</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/FHgI0PjVQzY?version=3" length="" type=""/><pubDate>Fri, 25 Dec 2026 19:30:28 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Diet and disease: can you eat your way into illness, and back out again?*
 
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+In 1996, Robert Lawrence Kuhn put that question to two specialists in front of a live audience: Jack Raso, a registered dietitian and consumer advocate who scrutinizes health and diet marketing claims, and Joe Goldstrich, a cardiologist who has been medical director of the Pritikin Longevity Center. Vegetarians, health professionals, and other audience members share their own stories. So, how does it sound after 30 years?
 
-#JohnBehr #CloserToTruth]]></content:encoded></item><item><title>From open source hits to OpenAI (Interview)</title><link>https://changelog.com/podcast/682</link><author></author><category>podcast</category><enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/682/the-changelog-682.mp3" length="" type=""/><pubDate>Fri, 5 Jun 2026 19:00:00 +0000</pubDate><source url="https://changelog.com/podcast">Podcast - Changelog</source><content:encoded><![CDATA[This week I’m talking with Max Stoiber, currently working on ChatGPT’s plugin directory and app platform at OpenAI. We discuss the hundreds of open source projects nobody remembers alongside the big ones like react-boilerplate and styled-components, how Spectrum became part of GitHub and eventually helped shape GitHub Discussions, the founder growth that came from building Stellate, the GraphQL cache that turned into a dual acquisition by Shopify and The Guild, and why ChatGPT apps feel like a new surface for software.Changelog++ members save 9 minutes on this episode because they made the ads disappear. Join today!Coder.com – Secure environments where devs and agents work in parallel. Open by design. Secure by default.
-WorkOS – Auth for CLI with AuthKit from WorkOS — Bring secure browser-based login to your terminal apps using the OAuth Device Flow, with the same polished AuthKit experience plus SSO, MFA, and passkeys. Learn more at WorkOS.com and AuthKit.comFly.io – The home of Changelog.com — Deploy your apps close to your users — global Anycast load-balancing, zero-configuration private networking, hardware isolation, and instant WireGuard VPN connections. Push-button deployments that scale to thousands of instances. Check out the speedrun to get started in minutes.
-Max’s open source and community pathLeadership and founder referencesTools, platforms, and companies mentioned]]></content:encoded></item><item><title>What Is the Real Unit of Selection? | Lisa Lloyd</title><link>https://www.youtube.com/watch?v=0nDJ_m9Epmw</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/0nDJ_m9Epmw?version=3" length="" type=""/><pubDate>Fri, 5 Jun 2026 18:30:02 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*What exactly gets selected in evolution — genes, organisms, groups, or something else entirely?*
+Note: _*MindQuest: Challenging Current Belief*_ was the forerunner of _Closer To Truth._ Recorded in 1996, it was never broadcast on television and is on YouTube for the first time. This is program 5 of 7, released here daily from December 21 to 27, 2026, to mark the series' 30th anniversary.
 
-Lisa Lloyd argues that the famous debate over the “unit of selection” actually combines several fundamentally different questions about evolution, adaptation, reproduction, and biological interaction.
+We now call it _Closer To Truth 0.0._ Fair warning, as Robert says: “the openings are garish; my mannerisms are awkward; my makeup is excessive.” Yet the guests are good, and the content, well, you can judge for yourselves.
 
-1:26 Four Different Meanings of “Unit of Selection”
-3:12 Replicators, Reproducers, and Interactors
-5:18 The Manifestor of Engineering Adaptation
-7:34 Selection Products vs. Engineering Adaptation
-9:50 Why Group Selection Became So Controversial
+Nutrition science has moved on since 1996, including on vitamin supplements. Nothing in this program is medical advice; talk to your doctor before changing your diet, supplements, or treatment.
 
-*Elisabeth Anne Lloyd* is an American philosopher of science specializing in the philosophy of biology. She is currently Distinguished Professor of History and Philosophy of Science and Medicine—as well as Adjunct Professor of biology—at Indiana University, Bloomington, affiliated faculty scholar at the Kinsey Institute and Adjunct Faculty at the Center for the Integrative Study of Animal Behavior.
+0:00 Introduction — Can diet defeat disease?
+1:18 Chemotherapy or beta-carotene?
+2:23 Meet the experts: Raso and Goldstrich
+2:53 What constitutes a good diet?
+3:56 Genetics and “nutritional roulette”
+5:08 How much fat? Olive oil and the Mediterranean example
+7:06 Can a diet be too low in fat?
+9:12 Tobacco, alcohol, and red wine
+11:45 Calorie restriction and longevity
+12:46 Sugar, salt, and refined and “natural” foods
+15:38 Organic food
+16:12 Meat, fish, and fat
+17:17 Audience vegetarians: why they don’t eat meat
+20:18 Is a vegetarian or vegan diet healthy?
+23:43 Irrational diets
+24:32 “Magic” foods: garlic and oat bran
+28:59 A restaurant owner on eating lighter
+30:28 Supplements and vitamin E
+33:51 Megadoses and homocysteine
+36:02 Vitamin C
+37:43 Vitamin A and beta-carotene
+39:38 Can supplements replace food?
+41:59 Natural carcinogens and relative risk
+43:35 Dangerous diets
+45:17 Stress, relaxed meals, and the French
+47:12 A physician’s advice: get a diet checkup
+48:18 Obesity and the psychology of eating
+50:18 Is sugar the biggest danger?
+50:44 How much of a supplement do we absorb?
+51:42 Stress, cortisol, and nutrition
+52:36 Closing reflections — a megadose of common sense
+53:33 After the sign-off: audience comments
 
-*More from Lisa Lloyd on Closer To Truth:*
-* Philosophy of Biology: https://www.youtube.com/playlist?list=PLFJr3pJl27pI44Mgu6SGECQL2bKcE4dmc
-* Closer To Truth contributor page: https://closertotruth.com/contributor/lisa-lloyd/
+*Jack Raso* is a registered dietitian and author. At the time of recording, he edited the _Nutrition Forum_ newsletter. His books include _Mystical Diets: Paranormal, Spiritual, and Occult Nutrition Practices._
+
+*Joe D. Goldstrich, MD,* is a cardiologist and former National Director of Education and Community Programs for the American Heart Association. He has served as medical director of the Pritikin Longevity Center and is the author of _The Cardiologist’s Painless Prescription for a Healthy Heart and a Longer Life._
+
+*More from this series on Closer To Truth:*
+MindQuest (1996) | Closer To Truth: https://www.youtube.com/playlist?list=PLd8rJKNtK1dg
+Watch Jack Raso on Closer To Truth: https://closertotruth.com/contributor/jack-raso/
+Watch Joe Goldstrich on Closer To Truth: https://closertotruth.com/contributor/joe-goldstrich/
 
 *Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
 
@@ -31,30 +61,33 @@ Lisa Lloyd argues that the famous debate over the “unit of selection” actual
 *Follow Us:*
 * Facebook: https://www.facebook.com/CloserToTruthTV/
 * Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
 
-Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+_*Closer To Truth,*_ created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
 
-#CloserToTruth #Meaning #ElisabethLloyd #Evolution #PhilosophyOfBiology]]></content:encoded></item><item><title>Joe Rogan Experience #2510 - Devon Larratt</title><link>https://www.youtube.com/watch?v=ZmejzHXudq0</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/ZmejzHXudq0?version=3" length="" type=""/><pubDate>Fri, 5 Jun 2026 17:00:12 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Devon Larratt is a veteran of the Canadian Armed Forces and a professional arm wrestler who is widely considered one of the sport’s greatest competitors.
+_*MindQuest: Challenging Current Belief*_ was produced in 1996. Executive Producer: Jack Martin. Director: Denis deVallance. Associate Producer: Brian Knowles. Cartoons by Brian Knowles. This series was never broadcast on television — when PBS executive Mel Rogers saw the pilot, he proposed renaming it, and Closer To Truth was born. MindQuest is where it all started.
 
-https://www.youtube.com/@devlarratt
-https://armbet.net
-https://linktr.ee/devonlarratt]]></content:encoded></item><item><title>What If Your Visual Cortex Were Replaced? | Arnold Zuboff</title><link>https://www.youtube.com/watch?v=emhyJNbMDEs</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/emhyJNbMDEs?version=3" length="" type=""/><pubDate>Fri, 5 Jun 2026 16:00:32 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Would your conscious experience remain the same if part of your brain were replaced by a machine?*
+In memory of Jack Martin, Denis deVallance, and Brian Knowles.
 
-Arnold Zuboff argues that if an artificial device preserved the same functional relationships as a biological brain region, then the resulting conscious experience — including qualia — would have to remain unchanged.
+#CloserToTruth #MindQuest #DietAndDisease #Nutrition #HeartHealth #Vitamins]]></content:encoded></item><item><title>Why Is God a Trinity? | Richard Swinburne</title><link>https://www.youtube.com/watch?v=SEJiSvm4IJ0</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/SEJiSvm4IJ0?version=3" length="" type=""/><pubDate>Fri, 25 Dec 2026 17:30:29 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Why would a perfectly good God exist as three divine persons rather than one?*
 
-1:07 The Argument for Functionalism
-1:42 Replacing the Visual Cortex
-3:54 Why Functional Equivalence Preserves Experience
-7:04 Can Functionalism Explain Qualia?
-8:30 Replacing More and More of the Brain
+Philosopher Richard Swinburne explores the mystery of the Christian Trinity, arguing that perfect goodness and unselfish love provide a philosophical foundation for understanding the Father, Son, and Holy Spirit.
 
-*Arnold Zuboff* is an American philosopher known for his work on personal identity, consciousness, and probability. He took his PhD at Princeton in 2009 under Thomas Nagel and spent most of his academic career at University College London.
+0:00 The Nature of the Trinity
+1:06 Perfect Goodness and Unselfish Love
+3:55 The Limits of the Trinity
+6:01 The Trinity as Monotheism
+8:02 The Philosophical Coherence of the Trinity
 
-*More from Arnold Zuboff on Closer To Truth:*
+*Richard Granville Swinburne* FBA is an English philosopher. He is an Emeritus Professor of Philosophy at the University of Oxford. Over the last 50 years, Swinburne has been a proponent of philosophical arguments for the existence of God.
+
+*More from Richard Swinsburne on Closer To Truth:*
 * Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
-* Understanding Consciousness - Closer To Truth - Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pJKWEUWv9X56y_ut3xwFDv1
-* Zuboff’s Universalism: https://loc.closertotruth.com/theory/zuboff-s-universalism
+* The Mind-Body Problem - Closer To Truth - Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pJzbnVP1l2mKvn1x6MGS9No
+* Swinburne’s Substance Dualism: https://loc.closertotruth.com/theory/swinburne-s-substance-dualism
+* Composite Dualism: https://loc.closertotruth.com/theory/composite-dualism
+* Closer To Truth contributors: https://closertotruth.com/contributor/richard-swinburne/
 
 *Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
 
@@ -67,104 +100,57 @@ Arnold Zuboff argues that if an artificial device preserved the same functional 
 *Follow Us:*
 * Facebook: https://www.facebook.com/CloserToTruthTV/
 * Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
-
-Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers. 
-
-#CloserToTruth #Consciousness #ArnoldZuboff #Functionalism #PhilosophyOfMind]]></content:encoded></item><item><title>The Control-vs-Magic Spectrum Building Agents</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/The-Control-vs-Magic-Spectrum-Building-Agents-e3k9n0g</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120953296/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-3%2F425443125-44100-2-832a150d176ad.mp3" length="" type=""/><pubDate>Fri, 5 Jun 2026 14:32:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[ is the Director of Data & AI at iFood and the architect behind iFood Pago's AI agent platform. This fintech system serves millions of restaurants across Brazil through WhatsApp and the iFood app. In this episode, he breaks down what it actually takes to ship agentic AI in production at scale.The Control-vs-Magic Spectrum Building Agents // MLOps Podcast #382 with Thiago Cardoso, Director of Data & AI at iFood🔹 Control vs. Magic — Thiago's spectrum model for thinking about AI agents, from deterministic pipelines to fully autonomous systems🔹 iFood Pago Explained — How iFood's embedded fintech arm uses AI agents to provide credit, loans, and financial services to restaurants🔹 WhatsApp as an AI Interface — Why WhatsApp is the primary channel for merchant interactions in Brazil and how agents are deployed there🔹 Multi-Agent Architecture — Why single monolithic agents break down and how to split them into sub-graphs with specialized contexts and tool sets🔹 Context Engineering — Why what you put in the agent's context window is more important than the model itself🔹 Human-in-the-Loop Design — How to build trust with merchants while minimizing friction in agentic workflows🔹 LangGraph in Production — How Thiago's team uses LangGraph to build stateful, multi-agent pipelines🔹 Debugging with AI — Generating on-the-fly HTML/JavaScript visualization tools to investigate data pipeline problems🔹 The Cost of Software Going to Zero — What happens to demand when software becomes nearly free to build🔹 Personalization at Scale — Serving millions of restaurants with AI that knows their business context🎯 This episode is for AI engineers, ML practitioners, and fintech builders who want to understand what production agentic AI looks like beyond the demos.[00:00] Control vs Magic in AI[00:18] Foodpago Fintech Ecosystem[08:59] Scaling Personalization with AI[15:04] Chat UI Evolution[20:22] Context Layer in Systems[26:39] Agent Growth Dynamics[33:39] Job Evolution with Open Claude[39:54] AI and Software Costs#AIAgents #Fintech #iFood]]></content:encoded></item><item><title>Is Time Fundamental? | Lee Smolin</title><link>https://www.youtube.com/shorts/vWe8MdIH5VQ</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/vWe8MdIH5VQ?version=3" length="" type=""/><pubDate>Thu, 4 Jun 2026 21:00:22 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[Is time real — or just something that emerges from deeper physics?
-
-Physicist Lee Smolin has spent years thinking about this question. His answer is increasingly radical: time is fundamental. Not emergent. Not a coordinate in a block universe. Real, and distinct from space.
-
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
-
-#LeeSmolin #IsTimeReal #CloserToTruth]]></content:encoded></item><item><title>Can AI Make People Feel Loved? | Julia Mossbridge</title><link>https://www.youtube.com/watch?v=HEk-whdFFAA</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/HEk-whdFFAA?version=3" length="" type=""/><pubDate>Thu, 4 Jun 2026 18:30:32 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Could an AI-powered robot make someone feel genuinely loved?*
-
-Julia Mossbridge describes experiments in which empathetic robots reduced anger and disgust, helped people feel heard without judgment, and inspired new approaches to trauma recovery, addiction, and well-being.
-
-0:55 The Loving AI Project
-1:42 Why Compassionate Robots May Help Prisoners
-3:04 What Happened in Human-Robot Conversations
-4:34 Unconditional Love, Time, and Motivation to Change
-7:13 The Time Machine App and Mental Time Travel
-
-*Dr. Julia Mossbridge* is an American cognitive neuroscientist, author and educator who works on understanding and training exceptional human performance including psi effects such as precognition, technological intuition, human-AI teaming, and accessing unconditional love.
-
-*More from Julia Mossbridge on Closer To Truth:*
-* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
-* CTT x MindFest 2025: https://www.youtube.com/playlist?list=PLFJr3pJl27pI-usOrbim0W1cyUA7aK2TU
-* Mossbridge’s Informational Substrate as Collective Unconscious: https://loc.closertotruth.com/theory/mossbridge-s-informational-substrate-as-collective-unconscious
-* Closer To Truth contributors: https://closertotruth.com/contributor/julia-mossbridge/
-
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
-
-*Join the Community:*
-* Membership (5,000+ videos): https://closertotruth.com/register/
-* Audio Podcast: https://closertotruth.podbean.com
-* Support the Show: https://closertotruth.com/donate/
-* Official Merchandise: https://www.bonfire.com/store/closertotruth/
-
-*Follow Us:*
-* Facebook: https://www.facebook.com/CloserToTruthTV/
-* Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
+* X: https://twitter.com/CloserToTruth
 
 Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
 
-#CloserToTruth #Meaning #JuliaMossbridge #ArtificialIntelligence #UnconditionalLove]]></content:encoded></item><item><title>Joe Rogan Experience #2509 - Caleb Hammer</title><link>https://www.youtube.com/watch?v=wt2sI8OdmWs</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/wt2sI8OdmWs?version=3" length="" type=""/><pubDate>Thu, 4 Jun 2026 17:00:39 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Caleb Hammer is a YouTuber and host of the program “Financial Audit.”
+#CloserToTruth #Meaning #RichardSwinburne #Trinity #PhilosophyOfReligion]]></content:encoded></item><item><title>MindQuest 1996: Alternative Medicine | Closer To Truth Prequel (never broadcast until now)</title><link>https://www.youtube.com/watch?v=aN0ePAW99TE</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/aN0ePAW99TE?version=3" length="" type=""/><pubDate>Thu, 24 Dec 2026 19:30:26 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Alternative medicine: horizons of healing, or approval of quackery?*
 
-https://www.youtube.com/c/calebhammer
-https://www.patreon.com/calebhammer
-https://www.calebhammer.com
+In 1996, Robert Lawrence Kuhn put two doctors on opposite sides of that question in front of a live audience: Joseph Jacobs, a pediatrician who directed the Office of Alternative Medicine at the National Institutes of Health, and Stephen Barrett, a psychiatrist and consumer advocate who fights health fraud. Patients, a physician, and other audience members share their own stories. So, how does it sound after 30 years?
 
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+Note: _*MindQuest: Challenging Current Belief*_ was the forerunner of _Closer To Truth._ Recorded in 1996, it was never broadcast on television. This is program 4 of 7, released here daily from December 21 to 27, 2026, to mark the series' 30th anniversary.
 
-Take 50% off a SimpliSafe system at https://simplisafe.com/ROGAN]]></content:encoded></item><item><title>Why Dark Matter Still Hasn&apos;t Been Found | Priya Natarajan</title><link>https://www.youtube.com/watch?v=C9Ogql_DJQg</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/C9Ogql_DJQg?version=3" length="" type=""/><pubDate>Thu, 4 Jun 2026 16:30:05 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Why can’t we detect something that seems to shape the entire universe?*
+We now call it _Closer To Truth 0.0._ Fair warning, as Robert says: “the openings are garish; my mannerisms are awkward; my makeup is excessive.” Yet the guests are good, and the content, well, you can judge for yourselves.
 
-Priyamvada Natarajan explains why astrophysical evidence for dark matter is overwhelming, why direct detection remains extraordinarily difficult, and why emerging observations may suggest dark matter is more complicated than physicists once thought.
+0:00 Introduction — Horizons of healing or approval of quackery?
+1:16 A scalpel and acupuncture needles
+2:05 Meet the experts: Jacobs and Barrett
+2:54 What is alternative medicine?
+4:59 Is there a three-part definition?
+6:48 Two categories or three?
+8:39 Do treatments migrate from fringe to mainstream?
+9:52 A thyroid cyst and meditation
+12:46 How many Americans use alternative medicine?
+14:28 “Alternative” vs. “complementary”
+16:48 Total system therapies: chiropractic, homeopathy, Ayurveda
+18:04 The royal family, homeopathy, and an irritable colon
+20:24 How do you measure a blockage?
+21:17 Can science measure whole-body healing?
+22:56 Barry Marshall and the healthy skeptic
+25:50 Acupuncture and the meta-analyses
+26:47 Is “traditional” medicine traditional? The DES lesson
+31:10 Aspirin and prenatal care: working without a mechanism
+32:28 Skeptics and zealots at the NIH
+35:27 The “bizarre bazaar” — and how to spot a quack
+38:02 Can quackery ever become proven? The aspirin challenge
+41:08 Herbs, meadowsweet tea, and aspirin
+42:12 Doctors, egos, and drug companies
+43:10 Why prevention took so long
+46:03 Genetics and the bell curve
+48:40 Mind-body therapies and the placebo response
+51:32 A physician on expectations, HMOs, and time with patients
+53:41 Why people credit treatments for natural recovery
+55:33 How should modern medicine respond?
+56:54 Closing reflections — sifting the wheat from the chaff
 
-0:37 Why Scientists Believe Dark Matter Exists
-1:36 Galaxy Rotation Curves and Invisible Matter
-4:32 The Search for Dark Matter Particles
-6:12 Why Dark Matter Is So Hard to Detect
-10:33 Could There Be More Than One Kind of Dark Matter?
-13:24 What Lensing Within Lensing May Reveal
+*Joseph Jacobs* is a pediatrician and former Director of the Office of Alternative Medicine at the National Institutes of Health. He holds a medical degree from Yale and an MBA from the Wharton School, and is a member of the St. Regis Mohawk Tribe.
 
-*Priyamvada "Priya" Natarajan* is a theoretical astrophysicist and professor of astronomy and physics at Yale University. Her work on mapping dark matter and dark energy through gravitational lensing has made her one of the leading figures in modern cosmology.
+*Stephen Barrett* is a retired psychiatrist, author, and consumer advocate, best known for combating health fraud. He founded Quackwatch and is the author of _The Vitamin Pushers._
 
-*More from Priyamvada Natarajan on Closer To Truth:*
-* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
-* Closer To Truth contributors: https://closertotruth.com/contributor/priyamvada-natarajan/
-
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
-
-*Join the Community:*
-* Membership (5,000+ videos): https://closertotruth.com/register/
-* Audio Podcast: https://closertotruth.podbean.com
-* Support the Show: https://closertotruth.com/donate/
-* Official Merchandise: https://www.bonfire.com/store/closertotruth/
-
-*Follow Us:*
-* Facebook: https://www.facebook.com/CloserToTruthTV/
-* Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
-
-Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
-
-#CloserToTruth #Cosmos #PriyamvadaNatarajan #DarkMatter #Cosmology]]></content:encoded></item><item><title>Web Native Game Development</title><link>https://softwareengineeringdaily.com/2026/06/04/web-native-game-development/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=web-native-game-development</link><author>SEDaily</author><category>podcast</category><enclosure url="https://traffic.megaphone.fm/SED5352771090.mp3" length="" type=""/><pubDate>Thu, 4 Jun 2026 09:00:28 +0000</pubDate><source url="http://softwareengineeringdaily.com/category/all-episodes/exclusive-content/podcast/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[The web has quietly become one of the most capable platforms for game development. Advances in WebAssembly, WebGL, and WebGPU have given developers tools that rival native desktop performance, while game engines like Unity and Godot have added robust web export pipelines. However, building games for the browser comes with its own set of constraints including file size, browser compatibility, and the need to quickly capture and maintain the player’s attention.Erik Dubbelboer is a Principal Engineer at Poki which is a web games platform serving over 100 million monthly users. He’s also a game developer himself, with titles including Silly Skies and Village Builder. His unusual position building developer tools that power the platform, while also shipping games on it, gives him a rare perspective on what it actually takes to succeed in web game development.In this episode, Erik joins Joe Nash to discuss the history of web games from the Flash era to today’s renaissance, how WebAssembly and WebGPU have transformed what is possible in the browser, the tradeoffs between different game engines for web publishing, and more.Joe Nash is a developer, educator, and award-winning community builder, who has worked at companies including GitHub, Twilio, Unity, and PayPal. Joe got his start in software development by creating mods and running servers for Garry’s Mod, and game development remains his favorite way to experience and explore new technologies and concepts.]]></content:encoded></item><item><title>The Rise of the Roman Empire</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-rise-of-the-roman-empire</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6a1e977b2ee21c89f08d364a/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=8A38Pd8h2ygw5kOM2o9vAuzbxbEx24FyqgtD1lcklOM" length="" type=""/><pubDate>Thu, 4 Jun 2026 02:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[How did a cluster of Iron Age huts grow into one of history's greatest civilisations?In the first episode of our series on the Roman Empire, we're joined by Dr Simon Elliott to trace Rome's rise - from its humble origins on the banks of the Tiber to the moment Augustus became the first Emperor. Why did Rome thrive when so many competitors fell? What were the key battles, the turning points, the extraordinary individuals who shaped the story?Make sure to join us for our second episode next week, when Dame Mary Beard will shed some light on how this mighty civilisation was ruled.Produced by James Hickmann and edited by Dougal Patmore.]]></content:encoded></item><item><title>What the Cosmos May — and May Not — Reveal About God | Owen Gingerich</title><link>https://www.youtube.com/watch?v=cKCZ1DANchA</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/cKCZ1DANchA?version=3" length="" type=""/><pubDate>Wed, 3 Jun 2026 18:30:02 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Can the natural world reveal anything about God?*
-
-Owen Gingerich argues that science raises profound questions about purpose, design, suffering, and human existence — while warning that nature alone cannot prove the existence or character of God.
-
-0:30 Natural Theology and the Design Argument
-1:04 Darwin Changed the Question of Design
-3:37 The Anthropic Principle and Human Existence
-4:39 Physics, Metaphysics, and the Multiverse
-6:38 What Nature May Reveal About God
-
-*Dr. Owen Gingerich* (1930 – 2023) was Professor Emeritus of Astronomy and History of Science at the Harvard-Smithsonian Center for Astrophysics.
-
-*More from Dr. Owen Gingerich on Closer To Truth:*
-* What is the Far Far Future of Humans in the Universe: https://www.youtube.com/playlist?list=PLFJr3pJl27pJ1G2I2FeEfD3rQtototWJY
-* Closer To Truth contributor page: https://closertotruth.com/contributor/owen-gingerich/
+*More from this series on Closer To Truth:*
+MindQuest (1996) | Closer To Truth: https://www.youtube.com/playlist?list=PLd8rJKNtK1dg
+Watch Joseph Jacobs on Closer To Truth: https://closertotruth.com/contributor/joseph-jacobs/
+Watch Stephen Barrett on Closer To Truth: https://closertotruth.com/contributor/stephen-barrett/
 
 *Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
 
@@ -177,116 +163,42 @@ Owen Gingerich argues that science raises profound questions about purpose, desi
 *Follow Us:*
 * Facebook: https://www.facebook.com/CloserToTruthTV/
 * Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
 
-Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+_*Closer To Truth,*_ created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
 
-#CloserToTruth #Meaning #OwenGingerich #NaturalTheology #PhilosophyOfReligion]]></content:encoded></item><item><title>Joe Rogan Experience #2508 - Joe Eszterhas</title><link>https://www.youtube.com/watch?v=pb3lyT4T6Hk</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/pb3lyT4T6Hk?version=3" length="" type=""/><pubDate>Wed, 3 Jun 2026 17:00:32 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Joe Eszterhas is an author, former journalist for “Rolling Stone,” and screenwriter known for films such as “Basic Instinct,” “Sliver,” “Showgirls,” and “Flashdance.”
+_*MindQuest: Challenging Current Belief*_ was produced in 1996. Executive Producer: Jack Martin. Director: Denis deVallance. Associate Producer: Brian Knowles. Cartoons by Brian Knowles. This series was never broadcast on television — when PBS executive Mel Rogers saw the pilot, he proposed renaming it, and Closer To Truth was born. MindQuest is where it all started.
 
-https://www.imdb.com/name/nm0000390/
+In memory of Jack Martin, Denis deVallance, and Brian Knowles.
 
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+#CloserToTruth #MindQuest #AlternativeMedicine #Quackery #Homeopathy #StephenBarrett]]></content:encoded></item><item><title>Joe Rogan Experience #2601 - Brian Redban</title><link>https://www.youtube.com/watch?v=gocI1srVc04</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/gocI1srVc04?version=3" length="" type=""/><pubDate>Thu, 24 Dec 2026 18:00:29 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Brian Redban is a comedian, producer, co-host of the podcast and live-streaming YouTube show “Kill Tony,” founder of the Deathsquad podcast network, and co-owner of the Sunset Strip Comedy Club in Austin.
 
-Use code ROGAN at https://BlueChew.com  to get 10% OFF + Free Overnight Shipping on your first order.
-
-Open an account in minutes at https://Chime.com/Rogan]]></content:encoded></item><item><title>What Makes You the Same Person Over Time? | Rebecca Goldstein</title><link>https://www.youtube.com/watch?v=yXivaFJk61k</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/yXivaFJk61k?version=3" length="" type=""/><pubDate>Wed, 3 Jun 2026 16:30:32 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Why do we still feel like the same person even after everything about us changes?*
-
-Rebecca Goldstein argues that personal identity is tied to a deep form of self-directed mattering — a persistent commitment to our own continuation across time despite constant physical and psychological change.
-
-0:21 Personal Identity and the Mattering Instinct
-1:03 Why We Care About Ourselves Differently
-2:22 Spinoza, Persistence, and Personal Identity
-3:14 The Paradox of Remaining the Same Person
-6:29 Can Personal Identity Be Self-Imagined?
-
-*Rebecca Newberger Goldstein* is a MacArthur Fellow and National Humanities Medal recipient whose ten acclaimed books span philosophy and fiction, including her new work _The Mattering Instinct: How Our Deepest Longing Drives Us and Divides Us._
-
-*More from Rebecca Newberger Goldstein on Closer To Truth:*
-* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
-* Rebecca N. Goldstein - Closer To Truth: https://www.youtube.com/playlist?list=PLFJr3pJl27pJHIwgd48GqNCJ0XWg8vuLu
-* Goldstein’s Mind-Body Problem: https://loc.closertotruth.com/theory/goldstein-s-mind-body-problem
-* Closer To Truth contributor page: https://closertotruth.com/contributor/rebecca-newberger-goldstein/
-
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
-
-*Join the Community:*
-* Membership (5,000+ videos): https://closertotruth.com/register/
-* Audio Podcast: https://closertotruth.podbean.com
-* Support the Show: https://closertotruth.com/donate/
-* Official Merchandise: https://www.bonfire.com/store/closertotruth/
-
-*Follow Us:*
-* Facebook: https://www.facebook.com/CloserToTruthTV/
-* Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
-
-Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers. 
-
-#CloserToTruth #Meaning #RebeccaGoldstein #PersonalIdentity #PhilosophyOfMind]]></content:encoded></item><item><title>Is Sex Irrational for Women? | Michael Tooley</title><link>https://www.youtube.com/shorts/fNX8WZYiVUY</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/fNX8WZYiVUY?version=3" length="" type=""/><pubDate>Wed, 3 Jun 2026 15:00:07 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[Philosopher Michael Tooley argues that sexual intercourse is irrational for women given the risks of pregnancy — and that men who encourage it behave immorally.
-
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
-
-#MichaelTooley #CloserToTruth]]></content:encoded></item><item><title>Consciousness Is Not What You Think | Swami Sarvapriyananda</title><link>https://www.youtube.com/shorts/J5nbzmlwGvA</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/J5nbzmlwGvA?version=3" length="" type=""/><pubDate>Wed, 3 Jun 2026 02:51:39 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[Consciousness isn't a thought, feeling, or emotion — it's what makes them possible. Swami Sarvapriyananda unpacks the Advaita Vedanta view of pure awareness.
-
-Full episode → https://www.youtube.com/watch?v=ezA8E_fj5XU
-
-Subscribe → https://www.youtube.com/@CloserToTruthTV
-
-#SwamiSarvapriyananda #Consciousness #CloserToTruth]]></content:encoded></item><item><title>Biology Is About Processes, Not Things | John Dupré</title><link>https://www.youtube.com/watch?v=YXuXRk5VmWQ</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/YXuXRk5VmWQ?version=3" length="" type=""/><pubDate>Tue, 2 Jun 2026 18:30:02 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Why do living things stay the same at all?*
-
-John Dupré argues that biology is not fundamentally about fixed substances or natural kinds, but about dynamic processes that maintain temporary stability amid constant change.
-
-0:00 Philosophy and Biology Merge Into One Another
-1:38 Why Biology Can Lose the Big Picture
-4:49 The Metaphysics of Natural Kinds
-6:06 Evolution Depends on Variability
-7:48 Biology Is About Processes, Not Substances
-
-*John Dupré* is a British philosopher of science. He is the director of Egenis, the Centre for the Study of Life Sciences, and professor of philosophy at the University of Exeter. Dupré's chief work area lies in philosophy of biology, philosophy of the social sciences, and general philosophy of science.
-
-*More from John Dupré on Closer To Truth:*
-* Philosophy of Biology: https://www.youtube.com/playlist?list=PLFJr3pJl27pI44Mgu6SGECQL2bKcE4dmc
-* Closer To Truth contributor page: https://closertotruth.com/contributor/john-dupre/
-
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
-
-*Join the Community:*
-* Membership (5,000+ videos): https://closertotruth.com/register/
-* Audio Podcast: https://closertotruth.podbean.com
-* Support the Show: https://closertotruth.com/donate/
-* Official Merchandise: https://www.bonfire.com/store/closertotruth/
-
-*Follow Us:*
-* Facebook: https://www.facebook.com/CloserToTruthTV/
-* Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
-
-Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
-
-#CloserToTruth #Meaning #JohnDupre #PhilosophyOfBiology #ProcessPhilosophy]]></content:encoded></item><item><title>JRE MMA Show #180 with Daniel Rodriguez</title><link>https://www.youtube.com/watch?v=0CrBPwS8OqU</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/0CrBPwS8OqU?version=3" length="" type=""/><pubDate>Tue, 2 Jun 2026 17:00:07 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Joe sits down with Daniel Rodriguez, a professional mixed martial artist competing in the Ultimate Fighting Championship’s welterweight division.
-
-https://www.ufc.com/athlete/daniel-rodriguez
+https://www.youtube.com/killtony
+https://www.youtube.com/@redban
+https://www.sunsetstripatx.com
+https://www.deathsquad.tv
 
 Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
 
 Don’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my promo code ROGAN.
 
-This video is sponsored by BetterHelp. Visit https://BetterHelp.com/JRE]]></content:encoded></item><item><title>Why AI Risk Could Arrive Fast | Roman Yampolskiy</title><link>https://www.youtube.com/watch?v=QKJ-KBayyRk</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/QKJ-KBayyRk?version=3" length="" type=""/><pubDate>Tue, 2 Jun 2026 16:30:03 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*How fast could AI move from useful tool to dominant intelligence?*
+Electrolyte Breakthrough: No artificial sweeteners. Get 25% off at bioptimizers.com/rogan]]></content:encoded></item><item><title>Consciousness as the Power to Choose | Victoria Trumbull</title><link>https://www.youtube.com/watch?v=CJvaHMusuTc</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/CJvaHMusuTc?version=3" length="" type=""/><pubDate>Thu, 24 Dec 2026 17:30:06 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*What if consciousness is inseparable from the freedom to act?*
 
-In this rapid-fire exchange, Roman Yampolskiy predicts AGI and ASI by 2028, widespread job redundancy, severe AI risks, and a long-term future in which humanity may no longer be central.
+Victoria Trumbull explores Henri Bergson's philosophy, in which consciousness and matter represent opposing yet interconnected tendencies within the creative movement of life.
 
-0:31 AGI and ASI Arrive by 2028
-1:24 AI Makes Current Jobs Redundant
-3:05 AI Harm, Casualties, and Extinction Risk
-4:16 Unsupervised AI Authority
-5:22 What an AI-Dominant Future Really Means
+0:00 The Irreducibility of Consciousness and Matter
+3:25 Creative Evolution and the Search for Freedom
+5:11 The Nervous System and the Capacity to Choose
+7:26 Creative Energy and the Emergence of Personhood
+8:43 Dualism of Tendency and Degrees of Consciousness
 
-*Roman V. Yampolskiy* is a tenured Associate Professor of Computer Science at the University of Louisville's Speed School of Engineering, where he founded and directs the Cyber Security Lab. Widely credited with coining the term "AI safety" in 2011, he is the author of _AI: Unexplainable, Unpredictable, Uncontrollable._
+*Victoria Trumbull* is a philosopher, researcher, and writer whose work concerns the nature of the mind and the relationship between time, memory, and the soul. She received her DPhil from the University of Oxford and is the author of _On the Memory of the Soul: Augustine and Bergson’s Metaphysics._
 
-*More from Roman V. Yampolskiy on Closer To Truth:*
+*More from Victoria Trumbull on Closer To Truth:*
 * Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
-* Artificial Intelligence (AI) & Advanced Technology - Closer To Truth Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pItdxcrvJ2o9zfHjFNdyoeG
-* Closer To Truth contributor page: https://closertotruth.com/contributor/roman-yampolskiy/
+* Understanding Consciousness - Closer To Truth - Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pJKWEUWv9X56y_ut3xwFDv1
+* Closer To Truth contributors: https://closertotruth.com/contributor/victoria-trumbull/
 
 *Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
 
@@ -299,35 +211,58 @@ In this rapid-fire exchange, Roman Yampolskiy predicts AGI and ASI by 2028, wide
 *Follow Us:*
 * Facebook: https://www.facebook.com/CloserToTruthTV/
 * Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
 
-Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers. 
+Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
 
-#CloserToTruth #Consciousness #RomanYampolskiy #ArtificialIntelligence #AGI]]></content:encoded></item><item><title>When Does Self-Consciousness Begin? | Michael Tooley</title><link>https://www.youtube.com/shorts/CLAj4WOY2CE</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/CLAj4WOY2CE?version=3" length="" type=""/><pubDate>Tue, 2 Jun 2026 15:00:24 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[Michael Tooley examines when developing humans actually acquire self-consciousness, memory, and the ability to envisage a future — and why these abilities are unlikely to exist before birth.
+#CloserToTruth #Consciousness #VictoriaTrumbull #DualismOfTendency #CreativeEvolution]]></content:encoded></item><item><title>Physics Systems in Games</title><link>https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/</link><author></author><category>podcast</category><enclosure url="https://media.transistor.fm/6bdea236/75c086a1.mp3" length="" type=""/><pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate><source url="https://softwareengineeringdaily.com/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Creating physics systems in games is one of the oldest challenges in the medium. Games can lean toward hyper-realistic simulation, exaggerated and playful physics, or something in between. However, every approach must strike a balance between physical plausibility and maintaining a fun experience.Mars First Logistics is a physics-driven transport simulation game set on a future version of Mars. Players accept contracts to deliver strange and unwieldy cargo, then design and build custom rovers capable of hauling it across the planet’s rugged terrain. The game stands out for its carefully tuned physics system, where collapses, flips, and spectacular crashes are an expected and often hilarious part of the learning process.Ian MacLarty is the creator of Mars First Logistics at the indie studio Shape Shop in Melbourne, Australia. He joins the show with Joe Nash to talk about the making of Mars First Logistics and the art of designing physics-driven gameplay.sponsor@softwareengineeringdaily.com]]></content:encoded></item><item><title>How The Victorians &apos;Invented&apos; Christmas</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/how-the-victorians-invented-christmas</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6b227a2f3453b83326ec7311/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=QCGWaVvvKUS5Eg5N5o6DB-OO7p5HKXTfFdiE5_ecU6k" length="" type=""/><pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Did the Victorians really invent Christmas as we know it? From pulling crackers to exchanging cards and gathering around the dinner table, a lot of what we recognise about our modern Christmas can be traced back to the Victorians. But they also had a lot of weird and wonderful traditions that haven't stuck around - dead robins on Christmas cards, parlour games involving fire and ghost stories told around the hearth.In this festive episode, Dan is joined by historian Professor Kate Williams to explore the bizarre, forgotten and enduring Christmas customs of the Victorian age, uncovering the origins of our favourite festive traditions and debunking some of the biggest myths surrounding the festive holidays.Produced by Mariana Des Forges and Georgie Turner and edited by Matthew Wilson and Dougal Patmore. The studio manager was Hanif Hussain and the production coordinator was Charlie Barrell. The channel manager is Tilda Furubrink.Dan Snow's History Hit is a History Hit podcast.History Hit is part of Little Dot Studios, a Certified B Corp™.]]></content:encoded></item><item><title>MindQuest 1996: The Light at the Moment of Death | Closer To Truth Prequel—never broadcast until now</title><link>https://www.youtube.com/watch?v=Z5pybBeE4m0</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/Z5pybBeE4m0?version=3" length="" type=""/><pubDate>Wed, 23 Dec 2026 19:30:03 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Does the light at the moment of death prove life after death — or is it a dying brain's last hallucination?*
 
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+In 1996, Robert Lawrence Kuhn put the question to nurse-researcher Madelaine Lawrence, who has interviewed dozens of patients who came back from the brink, and brain scientist Barry Beyerstein, who says the light is a brain shutting down. Susan Blackmore, whose own out-of-body experience once convinced her she had a soul, joins them, along with audience members with their own stories. So, how does it sound after 30 years?
 
-#MichaelTooley #CloserToTruth]]></content:encoded></item><item><title>Logs Are All You Need: Rethinking Observability with AI Agents</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Logs-Are-All-You-Need-Rethinking-Observability-with-AI-Agents-e3jthog</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120554704/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-26%2F424910030-44100-2-841f880ef27cc.mp3" length="" type=""/><pubDate>Tue, 2 Jun 2026 10:04:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[ is the founder of Sazabi (YC P26), the AI-native observability platform built for engineering teams who ship fast. He previously founded and exited a YC company — now he's back, betting that logs are all you need to replace Datadog.Logs Are All You Need: Rethinking Observability with AI Agents // MLOps Podcast #381 with Sherwood Callaway, the Founder of Sazabi🪵 Logs vs. The Three Pillars — Sherwood makes the case that the traditional observability stack (metrics, logs, traces) is overkill. In 2026, with AI agents in the loop, logs alone are sufficient — and dramatically simpler to instrument.🚨 AI-Generated Alerts, Not AI-Evaluated Alerts — Instead of using AI to triage your noisy alert stream, Sazabi generates the alerts autonomously from your logs and codebase — so you never configure a monitor again.🤖 Agent Sandboxing & Bash Access — How Sazabi gives its AI agent a persistent bash sandbox with CLI tool access, why every other action routes through that sandbox, and how RLS database permissions keep the agent from doing damage.🧠 Agentic Memory via Git — Sazabi's novel approach to persisting agent memory across threads using Git branches — enabling multiple parallel sub-agents to share findings without bloating the context window.🔀 Multi-Agent Parallelization — How Sazabi spawns sub-agents and background agents on-demand to investigate production issues in parallel, the way Claude Code displays a live to-do list of agent work.📊 Why Evals Are Hard (and What They Built Instead) — An honest conversation about the difficulty of evaluating agentic systems, log-based eval proxies, and why Sazabi still doesn't buy third-party eval tooling.⚡ MCP Servers, Skills Bloat & Context Management — The tradeoffs between MCP servers and local skill files, progressive tool disclosure, and why context window management is the hidden bottleneck in production agent systems.🎯 Building a Moat in 2026 — Sherwood and Demetrios debate what a defensible advantage actually looks like when every AI tool can be cloned fast. Spoiler: "We built it first" is not a moat.🚀 Beta Launch & Who It's For — Sazabi is in closed beta and opening the waitlist. If your team uses Cursor or Claude Code and you have production traffic you can't afford to break, this is built for you.👉 Perfect for: AI engineers, SREs, DevOps teams, and founders building production-grade agent systems who are questioning whether their current observability stack is overbuilt.[00:00] Genetic Agent Evolution[00:33] Dethroning Datadog[03:13] Sazabi vs Traditional Observability[10:47] MCP vs CLI Paradigm[15:12] Sandbox Usage for Agents[24:28] Genetic Prompt Optimization[32:34] Eval and Agent Spawning[38:45] RL Environment Tensions[45:40] Sazabi is hiring!#Observability #AIAgents #DevTools]]></content:encoded></item><item><title>The Hardware Bottleneck AI Can’t Fix</title><link>https://softwareengineeringdaily.com/2026/06/02/the-hardware-bottleneck-ai-cant-fix/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-hardware-bottleneck-ai-cant-fix</link><author>SEDaily</author><category>podcast</category><enclosure url="https://traffic.megaphone.fm/SED3212779095.mp3" length="" type=""/><pubDate>Tue, 2 Jun 2026 09:00:29 +0000</pubDate><source url="http://softwareengineeringdaily.com/category/all-episodes/exclusive-content/podcast/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Software engineering has developed powerful tools for observability, data management, and continuous testing, but hardware engineering has largely not kept pace. The feedback loops, tooling, and infrastructure that software engineers take for granted simply do not exist in most hardware programs.Nominal is a data platform built to help hardware organizations move at the same speed as software teams. It manages the hardware data supply chain end to end, from ingesting high-frequency sensor data off physical assets to enabling real-time control room monitoring, post-test analysis, and simulation correlation.Jason Hoch is the co-founder and CTO of Nominal, and he has a background spanning distributed data systems at Palantir and cloud infrastructure at Vercel. In this episode, Jason joins Kevin Ball to discuss why hardware engineering has lagged so far behind software in tooling and observability, the unique data challenges of working with high-frequency time series sensor data, how Nominal handles both real-time control room workflows and post-test analysis, why AI agents are transforming software development but have not yet made the same leap in hardware, and what it would take to close that gap.Kevin Ball or KBall, is the vice president of engineering at Mento and an independent coach for engineers and engineering leaders. He co-founded and served as CTO for two companies, founded the San Diego JavaScript meetup, and organizes the AI inaction discussion group through Latent Space.]]></content:encoded></item><item><title>The Ultimate Goal of Existence | Philip Goff</title><link>https://www.youtube.com/shorts/MuB80Ep0Bt4</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/MuB80Ep0Bt4?version=3" length="" type=""/><pubDate>Mon, 1 Jun 2026 21:00:40 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[What if the ultimate goal of existence is for God and the universe to come into a state of deep, organic unity?
+Note: _*MindQuest: Challenging Current Belief*_ was the forerunner of _Closer To Truth._ Recorded in 1996, it was never broadcast on television. This is program 3 of 7, released here daily from December 21 to 27, 2026, to mark the series' 30th anniversary.
 
-Philosopher Philip Goff explores a participatory vision of Christianity — where God and humanity are too different to unite, until God takes on a physical nature and shares in our form of existence so that we can share in God's.
+We now call it _Closer To Truth 0.0._ Fair warning, as Robert says: “the openings are garish; my mannerisms are awkward; my makeup is excessive.” Yet the guests are good, and the content, well, you can judge for yourselves.
 
-*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+0:00 Introduction — Heavenly light or dying brain?
+2:06 Meet the experts: Lawrence, Beyerstein, Blackmore
+2:41 What near-death patients report
+5:14 Beyerstein: the traumatized, shutting-down brain
+6:33 Tom's story: a tunnel, a light, a point of no return
+9:36 Blackmore's own out-of-body experience
+11:18 Afterlife hypothesis vs. dying-brain hypothesis
+12:08 Kenneth Ring's five stages of the experience
+15:28 One brain, many triggers — and why a tunnel?
+20:04 No light at all: cardiac arrest, nitrous oxide, dying brains
+24:01 Near death is not death — defining the terms
+26:19 Pronounced dead for twenty minutes
+31:03 Out-of-body experiences: a water heater, a bird's-eye view
+33:50 Hallucination or soul? The red shoe and a “shoe fetish”
+38:37 Near-death experiences across cultures
+40:21 Guiding AIDS patients toward the light
+42:47 A Cherokee ceremony and a Christian objection
+46:45 The brain builds a replacement world
+49:06 Oxygen loss, disinhibition, and endorphins
+51:36 The temporal lobe, seizures, and ketamine
+53:17 What would convince a skeptic? Shoelaces and random numbers
+59:02 A nurse, a presence, and a sister who had died
+1:01:50 The urn, and a Baptist minister on heaven and hell
+1:03:15 Hellish near-death experiences and religion
+1:05:22 Occam's razor: what would convince Blackmore?
+1:06:46 A spiritual path without an afterlife
+1:09:29 One case, comfort for the dying, no fear of death
+1:11:21 Closing reflections — who is right?
 
-#PhilipGoff #UltimateGoalOfExistence #CloserToTruth]]></content:encoded></item><item><title>The Network as a Program with Nate Foster</title><link>https://signals-threads.simplecast.com/episodes/the-network-as-a-program-with-nate-foster-307nOL4d</link><author>Jane Street</author><category>podcast</category><enclosure url="https://cdn.simplecast.com/media/audio/transcoded/60c74513-f6b4-4cd9-b731-9362bc93aac5/173026e7-14f0-44e7-8362-8c1923903f77/episodes/audio/group/5ff98771-d927-4fc2-8a48-176b4a80fec4/group-item/96231c05-c318-4275-ab95-59c06d879ee1/128_default_tc.mp3?aid=rss_feed&amp;feed=L9810DOa" length="" type=""/><pubDate>Mon, 1 Jun 2026 19:17:12 +0000</pubDate><source url="https://signals-threads.simplecast.com/">Podcast - Signals and Threads</source><content:encoded><![CDATA[Nate Foster is a professor at EPFL in Switzerland in the Networked Systems Abstractions Lab, and a visiting researcher at Jane Street on the Networking team. In this episode, he and Ron consider what happens when you bring a software mindset to network engineering. Can you use programming language theory and formal methods to realize the dream of software-defined networks? Along the way, they discuss how hyperscalers have shaped networking hardware; the return (or not) of multicast; the ways ML workloads are reshaping the networking layer; and the success Jane Street has had using an early Internet protocol, BGP, together with a more declarative high-level specification language.You can find the transcript for this episode on our website.Some links to topics that came up in the discussion:]]></content:encoded></item><item><title>The Three Divides in Consciousness Research | Naotsugu Tsuchiya</title><link>https://www.youtube.com/watch?v=__mxohUonC0</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/__mxohUonC0?version=3" length="" type=""/><pubDate>Mon, 1 Jun 2026 18:30:31 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Why does consciousness science remain so deeply divided?*
+*Madelaine Lawrence* is a nurse and researcher who taught at the University of Hartford and directed nursing education and research at Hartford Hospital. She is the author of _In a World of Their Own: Experiences of Unconscious Patients._
 
-Naotsugu Tsuchiya argues that today's consciousness research can be mapped across three major divides—from structure versus function to localist versus universalist theories, and ultimately the debate between intrinsic and extrinsic perspectives.
+*Barry Beyerstein* *(1947–2007)* was Professor of Biopsychology at Simon Fraser University in Vancouver, a scientific skeptic, and one of the world's foremost researchers on the relationship between brain function and behavior.
 
-0:00 Why Consciousness Research Became Legitimate Science
-3:47 Why Everyone Has a Theory of Consciousness
-4:26 The Three Divides in Consciousness Studies
-5:45 Intrinsic vs Extrinsic Perspectives
-7:58 Quantifying First-Person Experience
+*Susan Blackmore* is a psychologist, writer, and lecturer, and a leading scientific critic of parapsychology. Her books include _Dying to Live: Near-Death Experiences._
 
-*Naotsugu Tsuchiya* is a Professor of Cognitive Neuroscience at Monash University whose research focuses on the neural mechanisms underlying consciousness, perception, and subjective experience.
-
-*More from Naotsugu Tsuchiya on Closer To Truth:*
-* Tsuchiya’s Relational Approach to Qualia: https://loc.closertotruth.com/theory/tsuchiya-s-relational-approach-to-consciousness
-* Closer To Truth contributors: https://closertotruth.com/contributor/naotsugu-tsuchiya/
+*More from this series on Closer To Truth:*
+MindQuest (1996) | Closer To Truth: https://www.youtube.com/playlist?list=PLd8rJKNtK1dg
+Watch Barry Beyerstein on Closer To Truth: https://closertotruth.com/contributor/barry-beyerstein/
+Watch Susan Blackmore on Closer To Truth: https://closertotruth.com/contributor/susan-blackmore/
 
 *Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
 
@@ -340,25 +275,307 @@ Naotsugu Tsuchiya argues that today's consciousness research can be mapped acros
 *Follow Us:*
 * Facebook: https://www.facebook.com/CloserToTruthTV/
 * Instagram: https://www.instagram.com/closertotruth/
-* X: https://x.com/CloserToTruth
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
 
-Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+_*Closer To Truth,*_ created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
 
-#CloserToTruth #Consciousness #NaotsuguTsuchiya #HardProblemOfConsciousness #Qualia]]></content:encoded></item><item><title>The Great Fire of London</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-great-fire</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6a18562999c6430ed7c566e4/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=VAp2Zv_zLuw07mbMLU55L96OT7gd5VhWR8Ej6uW37Dc" length="" type=""/><pubDate>Mon, 1 Jun 2026 02:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[In the early hours of September 2, 1666, a small fire broke out on the ground floor of a baker's house in Pudding Lane. In five days, that small fire would devastate the third-largest city in the Western world.Adrian Tinniswood is a historian, teacher and writer. Adrian joins Dan to explore the cataclysm and consequences of the Great Fire of London. Together, they piece together the story of the Fire and its aftermath - the panic, the search for scapegoats, and the rebirth of a city.This episode was first released in 2024.Produced by James Hickmann and edited by Dougal Patmore]]></content:encoded></item><item><title>Joe Rogan Experience #2507 - Harland Williams</title><link>https://www.youtube.com/watch?v=51ds7IU7ZL8</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/51ds7IU7ZL8?version=3" length="" type=""/><pubDate>Fri, 29 May 2026 17:00:37 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Harland Williams is a comedian, author, actor, musician, filmmaker, and host of “The Harland Highway” podcast. His new movie, “Wingman,” is available now on all streaming services.
+_*MindQuest: Challenging Current Belief*_ was produced in 1996. Executive Producer: Jack Martin. Director: Denis deVallance. Associate Producer: Brian Knowles. Cartoons by Brian Knowles. This series was never broadcast on television — when PBS executive Mel Rogers saw the pilot, he proposed renaming it, and Closer To Truth was born. MindQuest is where it all started.
 
-https://www.youtube.com/@HarlandHighwayPodcast
-https://www.harlandwilliams.com
+In memory of Jack Martin, Denis deVallance, Brian Knowles, and Barry Beyerstein.
+
+#CloserToTruth #MindQuest #NearDeathExperience #LifeAfterDeath #SusanBlackmore #BarryBeyerstein]]></content:encoded></item><item><title>JRE MMA Show #191 - Protect Ya Neck</title><link>https://www.youtube.com/watch?v=3L9i7vaTkdM</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/3L9i7vaTkdM?version=3" length="" type=""/><pubDate>Wed, 23 Dec 2026 18:00:07 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Joe is joined by mixed martial artists John Rallo, Matt Serra, and Din Thomas.
+
+John Rallo owns Shogun Fights and is the owner and head coach of Ground Control Mixed Martial Arts Academy.
+
+https://www.groundcontrolbaltimore.com
+https://www.shogunfights.com
+
+Matt Serra is a mixed martial artist, co-host of “UFC Unfiltered” with Jim Norton, and host of “Geeking Out with Matt Serra.” He owns and instructs at Serra BJJ.
+
+https://www.youtube.com/@MattSerraBJJ
+https://www.serrabjjacademy.com
+
+Din Thomas is a mixed martial arts analyst, actor, and host of “Din Thomas’ Fight Court.”
+
+https://www.youtube.com/@FightCourt
 
 Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
 
-Get tickets now at https://MastersoftheUniverse.movie
+Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan
 
-Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan]]></content:encoded></item><item><title>AI Is Fast. AI Projects Are Slow. Let&apos;s Fix That.</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/AI-Is-Fast--AI-Projects-Are-Slow--Lets-Fix-That-e3k1c24</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120679940/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F425073746-44100-2-47225e862e688.mp3" length="" type=""/><pubDate>Fri, 29 May 2026 17:00:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[ (Co-founder & COO) and  (Co-founder & Chief Architect) of RocketRide join the MLOps Community to walk through AIDE — the AI Integrated Development Environment. RocketRide is an open-source AI pipeline platform that lets developers build, debug, and run production-grade agentic AI workflows directly from their IDE, with support for 13+ LLM providers, 8+ vector databases, and full multi-agent orchestration.AI Is Fast. AI Projects Are Slow. Let's Fix That. // MLOps Podcast #378 with JRocketRide's Joe Maionchi (Co-founder & COO) and Rod Christensen (Co-founder & Chief Architect)A huge shout-out to  ⁨RocketRide⁩  for this collaboration!🏗️ Why AI infrastructure needs standardization — how coding agents produce inconsistent "glue code" across projects and why a typed node graph fixes it⚡ Efficiency AI vs. Opportunity AI — the two paths companies take with generative AI, and which one actually compounds growth🔀 Multi-agent pipeline orchestration — running CrewAI, LangChain, and DeepAgent side-by-side to benchmark which works best for your use case💰 Cutting LLM costs in half — design-time strategies for routing tasks to cheaper models without sacrificing output quality🔍 Pipeline observability & debugging — logging every node step in dev and production so you can pinpoint exactly where a 10-step pipeline breaks🖼️ Beyond text: image, video & audio nodes — frame grabbing, OCR, Whisper transcription, and speech-to-text running on shared GPU infrastructure🚀 RocketRide Cloud — one-click deploy from local to cloud with dynamic GPU scaling and cost-efficient shared inference🧠 Intentionality in agentic development — why moving fast with AI agents creates "crappy code fast" and how skills/context files change the equation🔌 MCP support & framework-agnostic design — swap any model, tool, or framework without rewritesThis episode is essential for AI engineers, ML practitioners, and developers building production LLM applications who want to stop reinventing infrastructure and start shipping.[00:00] Cost Savings in AI[00:21] AI, Developer, and Software Development Evolution[02:51] Intentionality in Software Development[10:51] Model Skill Optimization[17:08] Primitives in AI Systems[29:00] Coding Agent Challenges[37:09] RocketRide Inspiration[44:42] Coding Agents and Documentation[47:40] RocketRide Cloud Overview]]></content:encoded></item><item><title>Biggest Mysteries in Physics: Antimatter, Dark Energy &amp; ToE - Don Lincoln | Lex Fridman Podcast #497</title><link>https://www.youtube.com/watch?v=1M3Vdl6DRkU</link><author>Lex Fridman</author><category>podcast</category><enclosure url="https://www.youtube.com/v/1M3Vdl6DRkU?version=3" length="" type=""/><pubDate>Fri, 29 May 2026 16:18:31 +0000</pubDate><source url="https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA">Podcast - Lex Fridman</source><content:encoded><![CDATA[Don Lincoln is a particle physicist at Fermilab who has spent decades working at the frontiers of high energy physics.
-Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep497-sb
+Use code ROGAN at https://BlueChew.com to get 10% OFF + Free Overnight Shipping on your first order.]]></content:encoded></item><item><title>What Would Count as Evidence for Quantum Consciousness? | Anirban Bandyopadhyay</title><link>https://www.youtube.com/watch?v=j76E2qsw_0E</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/j76E2qsw_0E?version=3" length="" type=""/><pubDate>Wed, 23 Dec 2026 17:30:35 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*How could scientists distinguish genuine quantum processes in the brain from phenomena that merely appear quantum?*
+
+Anirban Bandyopadhyay describes his experimental approaches to investigating consciousness and explains why individual quantum signatures are insufficient to establish a quantum explanation.
+
+0:00 Building Evidence for Quantum Consciousness
+1:55 Microtubule Experiments and Polyatomic Time Crystals
+5:21 Developing an Organic Quantum Computer
+7:54 Comparing Artificial and Human Brains
+9:10 Experimental Reproducibility and Proposed Applications
+
+*Anirban Bandyopadhyay* is an Indian physicist and nanoscientist known for his research in molecular electronics, unconventional computing, and biophysics of consciousness.
+
+*More from Anirban Bandyopadhyay on Closer To Truth:*
+* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
+* Understanding Consciousness - Closer To Truth - Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pJKWEUWv9X56y_ut3xwFDv1
+* Computational Theories: https://loc.closertotruth.com/theory/computational-theories
+* Closer To Truth contributors: https://closertotruth.com/contributor/anirban-bandyopadhyay/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+#CloserToTruth #Consciousness #AnirbanBandyopadhyay #QuantumConsciousness #Microtubules]]></content:encoded></item><item><title>MindQuest 1996: ESP and Psychic Experiences | Closer To Truth Prequel (never broadcast until now)</title><link>https://www.youtube.com/watch?v=ivl41Qiggrg</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/ivl41Qiggrg?version=3" length="" type=""/><pubDate>Tue, 22 Dec 2026 19:30:08 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Is the paranormal a new science — or an old fraud?*
+
+In 1996, Robert Lawrence Kuhn put two scientists who read the same studies and reach opposite conclusions about ESP (extrasensory perception) in front of a live audience: Marilyn Schlitz of the Institute of Noetic Sciences, who says a century of research shows these phenomena are more than imagination, and Susan Blackmore, a former parapsychologist who became one of its leading critics. A working psychic, a professional magician, and audience members with stories of their own join the argument. So, how does it sound after 30 years?
+
+Note: _*MindQuest: Challenging Current Belief*_ was the forerunner of _Closer To Truth._ Recorded in 1996, it was never broadcast on television. This is program 2 of 7, released here daily from December 21 to 27, 2026, to mark the series' 30th anniversary.
+
+We now call it _Closer To Truth 0.0._ Fair warning, as Robert says: “the openings are garish; my mannerisms are awkward; my makeup is excessive.” Yet the guests are good, and the content, well, you can judge for yourselves.
+
+0:00 Introduction — New science or old fraud?
+1:14 Palm reading: can hands foretell the future?
+2:01 Believers vs. scientists
+2:34 Meet the experts: Schlitz and Blackmore
+2:57 What makes something “paranormal”?
+4:02 Psi, ESP, telepathy, clairvoyance, precognition
+5:28 Out-of-body experiences, ghosts, psychokinesis
+6:33 Why Blackmore changed her mind
+7:45 Schlitz: a century of evidence
+8:32 Spiritualism and the Society for Psychical Research
+9:52 J.B. Rhine's lab and the Zener cards
+12:29 Why the card experiments fell out of favor
+13:31 Same data, opposite conclusions
+15:49 Can a skeptic suppress psychic effects? The sheep-goat effect
+17:39 A proposed test: believing vs. skeptical experimenters
+19:21 Anecdotal evidence: a working psychic
+21:36 Do psychics make good research subjects?
+26:32 Tarot, the Barnum effect, and a magician's view
+28:35 A dream, a voice, and an answering machine
+32:10 Blackmore: when chance feels psychic
+35:52 Skeptics, believers, and the baby with the bathwater
+36:36 Mystical oneness and a Christian objection
+39:57 Remote viewing, dream studies, and the Ganzfeld
+45:17 The Juilliard experiment and The Wiz
+46:16 Meta-analysis: do flawed studies matter?
+49:17 Oneness without the paranormal
+50:21 Open-minded skeptic or artificial polarity?
+51:48 Quantum mechanics and “mystery mongering”
+53:07 Distant healing experiments
+56:15 The case for new research methods
+57:09 Closing reflections — three possibilities
+
+*Susan Blackmore* is a psychologist, writer, and lecturer, and one of the best-known scientific critics of parapsychology. She is best known for _The Meme Machine_ and _Consciousness: An Introduction._
+
+*Marilyn Schlitz* is a social anthropologist and consciousness researcher, known for her work on psi, distant healing, and the mind-body connection. In 1996 she was director of research at the Institute of Noetic Sciences (IONS); she later served as its president and CEO and is president emeritus and a senior fellow.
+
+*More from this series on Closer To Truth:*
+MindQuest (1996) | Closer To Truth: https://www.youtube.com/playlist?list=PLd8rJKNtK1dg
+Watch Susan Blackmore on Closer To Truth: https://closertotruth.com/contributor/susan-blackmore/
+Watch Marilyn Schlitz on Closer To Truth: https://closertotruth.com/contributor/marilyn-schlitz/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+_*Closer To Truth,*_ created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+_*MindQuest: Challenging Current Belief*_ was produced in 1996. Executive Producer: Jack Martin. Director: Denis deVallance. Associate Producer: Brian Knowles. Cartoons by Brian Knowles. This series was never broadcast on television — when PBS executive Mel Rogers saw the pilot, he proposed renaming it, and Closer To Truth was born. MindQuest is where it all started.
+
+In memory of Jack Martin, Denis deVallance, and Brian Knowles.
+
+#CloserToTruth #MindQuest #ESP #Parapsychology #SusanBlackmore #MarilynSchlitz]]></content:encoded></item><item><title>Joe Rogan Experience #2600 - Matt McCusker</title><link>https://www.youtube.com/watch?v=PRnW9EGr7Rk</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/PRnW9EGr7Rk?version=3" length="" type=""/><pubDate>Tue, 22 Dec 2026 18:00:19 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Matt McCusker is a comedian, writer, actor, and co-host of “Matt and Shane’s Secret Podcast” with Shane Gillis. He is currently touring.
+
+https://www.netflix.com/title/82014936
+https://www.youtube.com/@MSsecretpod
+https://www.youtube.com/@mattmccusker9943
+https://mattmccusker.substack.com
+https://www.mssecretpodcast.com
+https://www.mattmccusker.com
+
+Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+
+50% off your first box at https://www.thefarmersdog.com/rogan!
+
+Great Coffee, Great Mission – Black Rifle Coffee is America’s Coffee. Visit blackriflecoffee.com/joerogan today to get 30% off your next order.]]></content:encoded></item><item><title>Quantum Physics Works Brilliantly, but What Does It Mean? | Paul Davies</title><link>https://www.youtube.com/watch?v=mVfhE3v6b14</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/mVfhE3v6b14?version=3" length="" type=""/><pubDate>Tue, 22 Dec 2026 17:30:09 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*How can one of the most successful theories in scientific history remain so deeply puzzling?*
+
+Paul Davies explores how the strange properties of quantum mechanics are driving a new technological revolution while leaving fundamental questions about reality unresolved.
+
+0:00 The Absurdity of Explaining the Universe
+6:44 Quantum 2.0 and the Next Technological Revolution
+9:29 From Classical Bits to Quantum Information
+14:39 Intrinsic Quantum Uncertainty
+18:39 Complementarity and the Einstein-Bohr Debate
+21:46 Superposition as a Blending of Alternate Realities
+23:22 Entanglement and the Limits of Communication
+28:27 Contextuality and the Role of Measurement
+31:21 Unresolved Foundations and Entanglement as a Technological Resource
+36:18 Quantum Mechanics, Time, and Cosmic Purpose
+
+*Paul Davies* is a theoretical physicist, cosmologist, and astrobiologist, and Regents’ Professor of Physics at Arizona State University, where he directs the Beyond Center for Fundamental Concepts in Science. His research focuses on the origins of the universe and life, the nature of time, quantum field theory, and the evolutionary origins of cancer.
+
+*More from Paul Davies on Closer To Truth:*
+* Paul Davies - Closer To Truth: https://www.youtube.com/playlist?list=PLFJr3pJl27pLetTwsMIM7OWzwESz9J2Nl
+* Davies’s Hidden Web of Information: https://loc.closertotruth.com/theory/davies-hidden-web-of-information
+* Davies’s Consciousness in the Cosmos: https://loc.closertotruth.com/theory/davies-s-consciousness-in-the-cosmos
+* Closer To Truth contributors: https://closertotruth.com/contributor/paul-davies/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+#CloserToTruth #Cosmos #PaulDavies #QuantumFoundations #QuantumInformation]]></content:encoded></item><item><title>Leading Engineering Teams Through AI Adoption</title><link>https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/</link><author></author><category>podcast</category><enclosure url="https://media.transistor.fm/01857584/c2045269.mp3" length="" type=""/><pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate><source url="https://softwareengineeringdaily.com/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[For many companies adopting AI, the instinct is to treat it as a tooling problem, where it’s a matter of buying the right assistant and switching it on. However, in a large engineering organization, a view is emerging that the real challenge with AI is managing how people use it. Teams move through the AI shift at wildly different paces and keep colliding with questions no tool can answer, such as who owns the code an agent writes, how to keep AI from burying everyone in inflated documents, and whether the rising spend on tokens is actually worth it.Cathy Nunez is the Senior Director of Developer Productivity at Confluent, which is a data streaming company whose platform helps organizations move and process data in real time. In this episode, she joins Gregor Vand to discuss the phases of AI adoption, why the shift is really about redesigning how work gets done rather than just going faster, the “slop grenade” problem of AI-inflated documents, how to reason about token cost and ROI, and which skills matter most for engineers as the tools keep changing.sponsor@softwareengineeringdaily.com]]></content:encoded></item><item><title>MindQuest 1996: The Brain-Mind Connection | Closer To Truth Prequel (never broadcast until now)</title><link>https://www.youtube.com/watch?v=2DkqZcGXzUs</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/2DkqZcGXzUs?version=3" length="" type=""/><pubDate>Mon, 21 Dec 2026 19:30:05 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Is consciousness just the brain at work — or does the mind exist beyond biology, beyond matter itself?*
+
+In 1996, Robert Lawrence Kuhn put this ancient question to two distinguished scientists on opposite sides of the debate, and neither gave an inch. Their exchange cuts to the heart of neuroscience, philosophy, and the search for human identity. So, how does it sound after 30 years? 
+
+Note: _*MindQuest: Challenging Current Belief*_ was the forerunner of _Closer To Truth._ Recorded in 1996, it was never broadcast on television. This is _MindQuest's_ first release on YouTube, marking its 30th anniversary. So, how does it look after 30 years? Robert’s hair has certainly changed color.
+
+We now call it _Closer To Truth 0.0._ Fair warning, as Robert says: “the openings are garish; my mannerisms are awkward; my makeup is excessive.” Yet the guests are good, and the content, well, you can judge for yourselves.
+
+0:00 Introduction — Is gray matter all that matters?
+2:50 Meet the experts: Beyerstein and Harman
+3:20 Is the mind just a product of the brain?
+5:06 Three positions: materialism, idealism, dualism
+8:05 Personal histories: how each came to his view
+10:41 Where do you stand? A one-word vote from the panel
+11:16 What is idealism? Why physicists drift toward it
+13:05 Reframing the problem: consciousness first
+15:00 Intentionality and synchronicity defined
+16:28 Is consciousness caused, or does it cause?
+18:57 The easy question: how does the brain produce sensation?
+20:32 A tour of the brain — functions and structures
+22:13 Human, gorilla, and dolphin brains
+26:44 The hard question: how does the brain produce a unified self?
+27:12 The 40-hertz response and the constructed self
+29:29 Dennett's Cartesian theater — and what's wrong with it
+31:18 The self, the soul, and the limits of western science
+32:31 What evidence would show consciousness beyond the brain?
+35:02 Harman's agenda: opening up science's epistemology
+36:10 Multiple personality and astigmatism
+38:19 Henri Bergson and the epistemological question
+39:15 Is the brain complex enough for consciousness?
+41:06 Can a supercomputer be conscious?
+42:32 Four Nobel laureates, four different positions
+44:52 What does it mean to truly know another person?
+46:05 The book metaphor: what science can and cannot read
+47:56 100 years from now: leap or more of the same?
+49:30 Looking ahead: consciousness studies, death, and survival
+50:56 The scientific method vs. the scientific spirit
+53:40 The software-hardware metaphor for mind and body
+55:36 Collective unconscious — local area networks of the mind?
+58:38 The materialist reply: brain chemistry
+1:01:00 Visualization therapy and the brain
+1:02:09 Closing reflections
+
+*Barry Beyerstein* *(1947–2007)* was Professor of Biopsychology at Simon Fraser University in Vancouver, a scientific skeptic, and one of the world's foremost researchers on the relationship between brain function and behavior.
+
+*Willis Harman* *(1918–1997)* was an engineer, systems scientist, and futurist who served as President of the Institute of Noetic Sciences, an interdisciplinary research organization dedicated to the study of consciousness, mind, and transcendental experience.
+
+*More from this series on Closer To Truth:*
+MindQuest (1996) | Closer To Truth: https://www.youtube.com/playlist?list=PLd8rJKNtK1dg
+Watch Barry Beyerstein on Closer To Truth: https://closertotruth.com/contributor/barry-beyerstein/
+Watch Willis Harman on Closer To Truth: https://closertotruth.com/contributor/willis-harman/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+_*Closer To Truth,*_ created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+_*MindQuest: Challenging Current Belief*_ was produced in 1996. Executive Producer: Jack Martin. Director: Denis deVallance. Associate Producer: Brian Knowles. Cartoons by Brian Knowles. This series was never broadcast on television — when PBS executive Mel Rogers saw the pilot, he proposed renaming it, and Closer To Truth was born. MindQuest is where it all started.
+
+In memory of Jack Martin, Denis deVallance, Brian Knowles, Barry Beyerstein, and Willis Harman.
+
+#CloserToTruth #MindQuest #Consciousness #MindBodyProblem #BarryBeyerstein]]></content:encoded></item><item><title>Emergence Without Metaphysical Magic | Andrew M. Davis</title><link>https://www.youtube.com/watch?v=SuUams274hU</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/SuUams274hU?version=3" length="" type=""/><pubDate>Mon, 21 Dec 2026 17:00:17 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Can consciousness emerge from a reality entirely devoid of experience?*
+
+Andrew M. Davis explores Whitehead's alternative to ultimate reductionism, explaining how experience, organization, and creative activity belong to the foundations of reality.
+
+0:00 Organization and the Limits of Reductionism
+2:17 Whitehead Between Weak and Strong Emergence
+5:59 Organism Versus Mechanism
+7:41 Creative Emergence and the Relationship Between Parts and Wholes
+9:23 The Irreducible Dimensions of Reality
+
+*Andrew M. Davis* is a philosopher, theologian, and scholar of world religions, and Program Director of the Center for Process Studies at Claremont School of Theology. His work focuses on process philosophy, interreligious studies, and promoting cross-cultural understanding and religious literacy.
+
+*More from Andrew M. Davis on Closer To Truth:*
+* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
+* Exploring Metaphysics - Closer To Truth - Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pKlTLdEILEurG_rJIAMX5nP
+* Closer To Truth contributors: https://closertotruth.com/contributor/andrew-davis/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+#CloserToTruth #Consciousness #AndrewMDavis #OrganicRealism #Emergence]]></content:encoded></item><item><title>Hypothesis Driven Agent Swarms and the Shared Notebook They Need</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Hypothesis-Driven-Agent-Swarms-and-the-Shared-Notebook-They-Need-e3u7i54</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/131368548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439378212-44100-2-ab061446d62a18.mp3" length="" type=""/><pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[Every agent run starts with a task and ends with an output. What happens in between gets thrown away: the judgment calls, the dead ends, the reasons one approach beat another. In this episode, Sean Kenny argues that this lost middle is why we still have to step in every few turns and tell our coding agents "no, we've always done it like this."Sean pushes back on the easy fixes. Rules files, hooks, skills and a Slack integration only scratch the surface. And once context is clean and verified, finding it is the easy part. The hard part is deciding what to store in the first place and keeping it true. He explains why making agents dig through their own past sessions is a wasteful crutch that breaks across teammates and harnesses. In his view, supplying the right context should be the harness's job, so the agent can focus on the work.Then the conversation gets bolder. If Sean were building an autonomous agent team, he'd leave Google Drive and Confluence to the humans, because there's no way to verify which parts are still true and he reckons 50 to 80 percent of it is rubbish. He'd build on a verified record of what the agents actually did instead. We cover why a team can't run on two sources of truth, and what it would take to point a swarm of agents at a company's biggest bottleneck. We also get into why handing over that much autonomy looks less like jumping off a cliff and more like how executives already run organizations they can't see in full.Demetrios Brinkmann: https://www.linkedin.com/in/dpbrinkmSean Kenny: https://www.linkedin.com/in/sean-kenny-54627116a[1:14] Autonomy through context[2:37] The lost middle of every agent run[3:19] Can rules hooks or skills fix it[4:12] Why there is no easy fix[4:40] Storage not retrieval[5:36] Curated traces vs replaying sessions[7:45] One source of truth for agent teams[8:18] Pointing a swarm at a bottleneck[9:02] All in on agents without a safety net]]></content:encoded></item><item><title>What Inspired “What Is It Like to Be a Bat”? | Thomas Nagel</title><link>https://www.youtube.com/shorts/xAE8ayCv8n0</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/xAE8ayCv8n0?version=3" length="" type=""/><pubDate>Mon, 21 Dec 2026 11:49:22 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[Thomas Nagel, 2026 Berggruen Prize laureate, reveals the personal experience behind his landmark paper and explores the gap between subjective consciousness and objective scientific knowledge.
+
+Watch the full episode with Thomas Nagel here: https://youtu.be/nueiTsocExc
+
+Subscribe to Closer To Truth: https://www.youtube.com/@CloserToTruthTV
+
+#ThomasNagel #CloserToTruth #Consciousness #Evolution #Philosophy]]></content:encoded></item><item><title>The Real Sherlock Holmes</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-real-sherlock-holmes</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6b2274a93453b83326e8b552/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=N9fQAZJbUY3rBO4c44gy--Sv_-qfOrRWWP8XRjrgYcs" length="" type=""/><pubDate>Mon, 21 Dec 2026 03:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[In Victorian Edinburgh, a surgeon named Dr Joseph Bell was astounding his medical students with his extraordinary powers of deduction. Among those students was a young Arthur Conan Doyle. Working alongside police surgeon Henry Duncan Littlejohn, he also investigated some of Victorian Britain's most notorious murders, pioneering forensic techniques that would transform criminal investigations forever.Historian Dr Lindsey Fitzharris joins Dan to tell the true story of the men who inspired the great literary detective. She got the chance to read Bell's own diaries - opened for the first time in over a century.Produced by Mariana Des Forges and edited by Dougal PatmoreDan Snow's History Hit is a History Hit podcast.History Hit is part of Little Dot Studios, a Certified B Corp™.]]></content:encoded></item><item><title>Anthropic &amp; the Future of AI: Claude, Claude Code, Programming &amp; Agents | Lex Fridman Podcast #507</title><link>https://www.youtube.com/watch?v=Ghu6Od2nCuA</link><author>Lex Fridman</author><category>podcast</category><enclosure url="https://www.youtube.com/v/Ghu6Od2nCuA?version=3" length="" type=""/><pubDate>Sun, 20 Dec 2026 21:24:17 +0000</pubDate><source url="https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA">Podcast - Lex Fridman</source><content:encoded><![CDATA[Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.
+Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb
 See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.
 
 *Transcript:*
-https://lexfridman.com/don-lincoln-transcript
+https://lexfridman.com/boris-cherny-katelyn-lesse-transcript
 
 *CONTACT LEX:*
 *Feedback* - give feedback to Lex: https://lexfridman.com/survey
@@ -367,54 +584,53 @@ https://lexfridman.com/don-lincoln-transcript
 *Other* - other ways to get in touch: https://lexfridman.com/contact
 
 *EPISODE LINKS:*
-Don's Facebook: https://facebook.com/Dr.Don.Lincoln/
-Don's Website: https://drdonlincoln.com/
-Don's LinkedIn: https://bit.ly/4nHeNiF
-Don's YouTube Playlist: https://bit.ly/3PCIW67
-Don's X: https://x.com/DrDonLincoln
-Don's Books: https://amzn.to/4uYbkOZ
-Don's Great Courses: https://shop.thegreatcourses.com/don-lincoln
-Don's Audible: https://adbl.co/4wGioRV
-Fermilab's YouTube: https://www.youtube.com/fermilab
-Fermilab's Website: https://www.fnal.gov/
-Fermilab's X: https://x.com/fermilab
+Boris's X: https://x.com/bcherny
+Katelyn's X: https://x.com/katelyn_lesse
+Boris's Website: https://borischerny.com/
+Katelyn's Website: https://katelynlesse.com
+Claude: https://claude.ai
+Claude Code: https://claude.com/product/claude-code
+Anthropic: https://anthropic.com
 
 *SPONSORS:*
 To support this podcast, check out our sponsors & get discounts:
-*Upwork:* Platform for hiring freelancers.
-Go to https://lexfridman.com/s/upwork-ep497-sb
-*Larridin:* Measure AI adoption in your business.
-Go to https://lexfridman.com/s/larridin-ep497-sb
-*Fin:* AI agent for customer service.
-Go to https://lexfridman.com/s/fin-ep497-sb
+*Crosby:* AI law firm for commercial contracts.
+Go to https://lexfridman.com/s/crosby-ep507-sb
+*Shop:* Turns any AI agent into your personal shopper.
+Go to https://lexfridman.com/s/shop-ep507-sb
 *LMNT:* Zero-sugar electrolyte drink mix.
-Go to https://lexfridman.com/s/lmnt-ep497-sb
-*Shopify:* Sell stuff online.
-Go to https://lexfridman.com/s/shopify-ep497-sb
+Go to https://lexfridman.com/s/lmnt-ep507-sb
+*NetSuite:* Business management software.
+Go to https://lexfridman.com/s/netsuite-ep507-sb
+*Plaud:* AI-powered note-taking devices and software.
+Go to https://lexfridman.com/s/plaud-ep507-sb
+*Higgsfield AI:* AI-based video generation, filmmaking, and creative studio.
+Go to https://lexfridman.com/s/higgsfield-ep507-sb
 *Perplexity:* AI-powered answer engine.
-Go to https://lexfridman.com/s/perplexity-ep497-sb
+Go to https://lexfridman.com/s/perplexity-ep507-sb
 
 *OUTLINE:*
 0:00 - Introduction
-0:49 - Unifying the laws of nature
-15:20 - Einstein, special relativity, and general relativity
-32:27 - Electroweak force
-44:09 - How particle colliders work
-1:02:12 - Higgs boson discovery
-1:12:32 - Theory of everything
-1:42:17 - Physics of empty space
-1:49:41 - Antimatter
-2:10:31 - Dark energy
-2:14:20 - Dark matter
-2:42:56 - Future of physics
+3:18 - Engineering behind Claude & Claude Code
+4:47 - Claude writes 100% of Claude Code
+18:28 - Strategies of working with Claude
+29:15 - 10x to 100x programming productivity gains
+54:52 - Multi-agent AI systems
+1:07:31 - The Bitter Lesson
+1:19:28 - Hiring engineers and advice for young people
+1:25:26 - Claude vs competition
+1:43:13 - AI swarms
+1:52:51 - AI effect on jobs and meaning
+2:03:08 - Harness engineering
+2:23:07 - Nature of intelligence
 
 *PODCAST LINKS:*
 - Podcast Website: https://lexfridman.com/podcast
 - Apple Podcasts: https://apple.co/2lwqZIr
-- Spotify: https://spoti.fi/2nEwCF8
+- Spotify: https://open.spotify.com/episode/0t3NFoql3jFVlFW5iTWfIN
 - RSS: https://lexfridman.com/feed/podcast/
-- Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4
-- Clips Channel: https://www.youtube.com/lexclips
+- Podcast Playlist: https://youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4
+- Clips Channel: https://youtube.com/lexclips
 
 *SOCIAL LINKS:*
 - X: https://x.com/lexfridman
@@ -424,68 +640,216 @@ Go to https://lexfridman.com/s/perplexity-ep497-sb
 - Facebook: https://facebook.com/lexfridman
 - Patreon: https://patreon.com/lexfridman
 - Telegram: https://t.me/lexfridman
-- Reddit: https://reddit.com/r/lexfridman]]></content:encoded></item><item><title>Joe Rogan Experience #2506 - Michelle Thaller</title><link>https://www.youtube.com/watch?v=GZCmYrgOZU0</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/GZCmYrgOZU0?version=3" length="" type=""/><pubDate>Thu, 28 May 2026 17:00:15 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Michelle Thaller, PhD, is an astrophysicist, award-winning science communicator, and retired NASA executive who worked at NASA’s Goddard Space Flight Center and NASA Headquarters. Her work has appeared in documentaries, podcasts, and television programs on The Science Channel, History Channel, Discovery, National Geographic, NPR, and many other platforms.
+- Reddit: https://reddit.com/r/lexfridman]]></content:encoded></item><item><title>Was Humanity Ever the Smartest Thing in Reality? | Nick Bostrom</title><link>https://www.youtube.com/watch?v=XUBT36OwsUA</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/XUBT36OwsUA?version=3" length="" type=""/><pubDate>Sun, 20 Dec 2026 17:00:03 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*What happens when human intelligence is no longer the standard against which other minds are measured?*
 
-https://www.youtube.com/@mlthaller
-https://www.drmichellethaller.com]]></content:encoded></item><item><title>Architecting Modern AI Systems: Platforms, Agents, and Integration</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Architecting-Modern-AI-Systems-Platforms--Agents--and-Integration-e3k0qlu</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120662142/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F425050284-44100-2-2fafe6fa3fe03.mp3" length="" type=""/><pubDate>Thu, 28 May 2026 16:00:31 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[BuzzHPC Roundtable episode: Architecting Modern AI Systems: Platforms, Agents, and Integration Big shout-out to BuzzHPC for the collaboration!As AI systems evolve into more autonomous, agent-driven architectures, the way we design platforms, tools, and infrastructure is rapidly changing. In this session with BuzzHPC, we explore the shifting boundary between platforms and tools, what developers expect platform providers to handle versus what they want to control and build themselves. We unpack what modern agentic stacks look like today, how teams are structuring them in production, and where these architectures are heading as systems become more complex and distributed. A key focus will also be on agent interoperability, how different agents communicate, coordinate, and operate within shared environments.Finally, we share insights and lessons from a recent AI hackathon delivered in partnership with Bell, Buzz, Mila, and KHP, highlighting how these concepts are being tested and applied by builders in real-world scenarios.Allen has held senior technical and AI leadership roles at companies like Oracle and Intel. He's very active in the AI research space and open source communities. He's passionate about improving the creativity and coherence of AI systems.Frédéric is Senior Director of AI Applications Development at Mila (Quebec AI Institute), where he leads a team focused on building the engineering foundations for applied AI systems. His work centers on translating cutting-edge research into scalable applications, including AI-driven platforms and agent-based systems used across research and industry collaborations.Shuo leads the Responsible AI Office for Bell Canada, where all AI use cases are reviewed and assessed for potential harm and bias. Previously, he led a team of data scientists to expand a large-scale ML program to improve customer support effectiveness.~~~~~~~~ ✌️Connect With Us ✌️ ~~~~~~~Connect with Frédéric on LinkedIn: /benard/Connect with Shuo on LinkedIn: /shuow/]]></content:encoded></item><item><title>Autonomous Drone Delivery at Scale</title><link>https://softwareengineeringdaily.com/2026/05/28/autonomous-drone-delivery-at-scale/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=autonomous-drone-delivery-at-scale</link><author>SEDaily</author><category>podcast</category><enclosure url="https://traffic.megaphone.fm/SED5061833222.mp3" length="" type=""/><pubDate>Thu, 28 May 2026 09:00:14 +0000</pubDate><source url="http://softwareengineeringdaily.com/category/all-episodes/exclusive-content/podcast/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Autonomous drone delivery has long been the stuff of science fiction, but ongoing advances have moved the space from experimental to operational. Zipline is one of the leading companies in this space, with drones that charge between missions and fly autonomously to deliver packages directly to customers.Kyle Madonia is the VP of Application Software and IT at Zipline, and she previously spent a decade as an engineer at SpaceX. In this episode, Kyle joins Gregor Vand to discuss how Zipline’s software stack powers end-to-end autonomous delivery, the engineering challenges of managing drone fleets at scale, and how the team approaches software releases for safety-critical systems.]]></content:encoded></item><item><title>[Special Announcement] MLOps Community Linux Foundation</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Special-Announcement-MLOps-Community-Linux-Foundation-e3jvdrr</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120616251/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-27%2F424988428-44100-2-fa5e02fec5e8f.mp3" length="" type=""/><pubDate>Thu, 28 May 2026 07:04:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[Big news: the MLOps Community is joining the Linux Foundation to become the official user community of the new Agentic AI Foundation (AAIF). The AAIF is the neutral home for open source projects like the Model Context Protocol (MCP), goose, and AGENTS.md, co-founded by Anthropic, Block, and OpenAI. With that governance and scaffolding now in place, the open source agent ecosystem has room to scale, and the MLOps Community is right in the middle of it.Everything you love about the community from the past six years keeps going, and we are adding even more on top.- Official user community: MLOps Community becomes the user community of the Agentic AI Foundation under the Linux Foundation.- The projects: MCP, goose, and AGENTS.md now live under one open, neutral governance structure built to scale.- Nothing goes away: The podcast, the global meetups, the weekly newsletter, the Slack workspace, and the virtual events all continue.- New: Ambassador Program: Just opened for applications, so you can get more involved in the community.- AgentCon EU: September 17 and 18 in Amsterdam.- AgentCon North America: October 22 and 23 in San Jose.- A possible new name: The podcast may become "Agentic Conversations," because honestly all we talk about is agents. Tell me what you think in the comments.If you build with AI agents or follow the open source agent ecosystem, this is the update to bookmark. This is MLOps Community 2.0.- MLOps Community: https://mlops.community- MLOps Community 2.0: https://mlops.community/blog/mlops-community-2-0- Agentic AI Foundation: https://aaif.io- Ambassadors: https://aaif.io/ambassadors- Linux Foundation AAIF announcement: https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation- AgentCon and MCPCon events: https://events.linuxfoundation.org/aaif-events/- Model Context Protocol (MCP): https://modelcontextprotocol.io- goose: https://goose-docs.ai- AGENTS.md: https://agents.mdTimestamps (approximate, adjust before publishing):00:00 The big announcement00:12 Joining the Linux Foundation's Agentic AI Foundation00:30 Why it matters: MCP, goose, and AGENTS.md00:48 What is not changing: podcast, meetups, newsletter, Slack01:15 What is new: the Ambassador Program01:30 AgentCon EU in Amsterdam and North America in San Jose01:55 A new name for the podcast: Agentic Conversations?02:10 MLOps Community 2.0#AgenticAI #MCP #LinuxFoundation]]></content:encoded></item><item><title>SAS Hijacked A Fascist Train To Liberate A Concentration Camp</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/wwiis-greatest-sas-mission-the-great-train-raid</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6a0c38e4130c794879b8f9cf/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=7yzyJqNeBHhduynB1GbQQAPvRpvKe85RwuVYYHhj1e0" length="" type=""/><pubDate>Thu, 28 May 2026 02:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Today, we uncover a forgotten SAS mission straight out of a war thriller: an elite unit jumps the chain of command and hijacks a 'pirate train', turning it into a weapon against fascist Italy. Their goal? To launch a surprise attack deep behind enemy lines on an Italian concentration camp and free its prisoners.Historian Damien Lewis joins us to reveal the breathtaking tale of WWII’s most cinematic untold raid. Damien is the author of 'SAS: The Great Train Raid' and 'SAS Great Escapes 5'.Produced by James Hickmann and edited by Dougal Patmore.]]></content:encoded></item><item><title>JRE MMA Show #179 with Josh Thompson &amp; &quot;Big&quot; John McCarthy</title><link>https://www.youtube.com/watch?v=OMxdrALf8D4</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/OMxdrALf8D4?version=3" length="" type=""/><pubDate>Wed, 27 May 2026 17:00:18 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Joe sits down with Josh Thompson, a retired champion mixed martial artist and fight analyst, and "Big" John McCarthy, a veteran mixed martial arts referee, Professional Fighters League commentator, and founder of Big John McCarthy’s C.O.M.M.A.N.D., an internationally recognized training school for referees and judges in mixed martial arts. Josh and John host the “Weighing In” podcast.
+Nick Bostrom explores how superintelligence could challenge our understanding of reality and force us to reconsider humanity's place within it.
 
-https://www.youtube.com/@WeighingIn
-https://linktr.ee/weighinginpodcast
-https://www.mmareferee.com
+0:00 The AI Singularity and Intelligence Explosion
+5:31 Recursive Self-Improvement and AI Takeoff Signals
+9:05 Paths to Superintelligence and the Diffusion of AI Capabilities
+13:31 Recognizing and Experiencing the Singularity
+15:55 The Epistemic Limits of Human Understanding
+21:08 Super Beneficiaries, Digital Welfare, and Consciousness
+31:42 Human-Centered AI Alignment and Moral Super Patients
+39:10 Expanding the Moral Circle and Possible Cosmic Norms
+45:04 Guardian AIs and the Protection of Human Autonomy
+56:32 Fretful Optimism and the Future of Humanity
+
+*Nick Bostrom* is a Swedish-born philosopher, founder of the Macrostrategy Research Initiative, and former Professor of Philosophy at the University of Oxford, where he directed the Future of Humanity Institute. His research focuses on artificial intelligence, existential risk, human enhancement, the simulation argument, and the long-term future of humanity.
+
+*More from Nick Bostrom on Closer To Truth:*
+* Bostrom’s Computational Functionalism: https://loc.closertotruth.com/theory/bostrom-s-computational-functionalism
+* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
+* AI & Transhumanism: Consciousness & Virtual Immortality: https://www.youtube.com/playlist?list=PLFJr3pJl27pLBykRIT50N-7muyq8MCPgP
+* Closer To Truth contributors: https://closertotruth.com/contributor/nick-bostrom/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+Closer To Truth, created and hosted by Robert Lawrence Kuhn, presents the world's greatest thinkers exploring humanity's deepest questions. Discover fundamental issues of existence and sentience. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+#CloserToTruth #Consciousness #NickBostrom #DigitalMinds #GuardianAI]]></content:encoded></item><item><title>Why Simplicity Matters in the Argument for God | Richard Swinburne</title><link>https://www.youtube.com/watch?v=O5dfUL3dvKM</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/O5dfUL3dvKM?version=3" length="" type=""/><pubDate>Sat, 19 Dec 2026 19:30:16 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Could the existence of God be evaluated using the same reasoning that scientists and detectives use to assess evidence?*
+
+Richard Swinburne argues that simplicity and explanatory power make theism a compelling hypothesis. Individual pieces of evidence may increase the probability of God's existence, but can their combined weight make it more probable than not?
+
+0:00 Criteria for Evaluating Explanatory Theories
+2:02 The Detective Analogy and the Importance of Simplicity
+5:04 Four Features of the Universe Requiring Explanation
+6:55 God as a Simple Explanatory Hypothesis
+9:44 The Cumulative Inductive Argument for God
+
+*Richard Granville Swinburne* FBA is an English philosopher. He is an Emeritus Professor of Philosophy at the University of Oxford. Over the last 50 years, Swinburne has been a proponent of philosophical arguments for the existence of God.
+
+*More from Richard Swinsburne on Closer To Truth:*
+* Big Questions About God - Closer To Truth - Core Topic: https://www.youtube.com/playlist?list=PLFJr3pJl27pKyjextCjGsYzvrMvWCj4tX
+* Swinburne’s Substance Dualism: https://loc.closertotruth.com/theory/swinburne-s-substance-dualism
+* Composite Dualism: https://loc.closertotruth.com/theory/composite-dualism
+* Closer To Truth contributors: https://closertotruth.com/contributor/richard-swinburne/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+#CloserToTruth #Meaning #RichardSwinburne #ExistenceOfGod #InductiveReasoning]]></content:encoded></item><item><title>Think For Yourself | MindQuest (30th Anniversary)</title><link>https://www.youtube.com/shorts/hrUe-1A8dM8</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/hrUe-1A8dM8?version=3" length="" type=""/><pubDate>Sat, 19 Dec 2026 16:52:35 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[_*“Take nothing—I mean zip!—for granted.”*_
+
+In 1996, Robert Lawrence Kuhn made _*MindQuest: Challenging Current Belief,*_ a seven-part series that was never broadcast. It was the forerunner of _Closer To Truth._ Thirty years later, all seven programs are premiering on this channel, December 21–27, 2026.
+
+*Subscribe to _Closer To Truth:_* https://www.youtube.com/@CloserToTruthTV
+
+#MindQuest #CloserToTruth #RobertLawrenceKuhn #CriticalThinking]]></content:encoded></item><item><title>Can Future Physics Explain Psychic Phenomena? | Dean Radin</title><link>https://www.youtube.com/watch?v=rh40YgQNEM0</link><author>Closer To Truth</author><category>podcast</category><enclosure url="https://www.youtube.com/v/rh40YgQNEM0?version=3" length="" type=""/><pubDate>Sat, 19 Dec 2026 16:00:39 +0000</pubDate><source url="https://www.youtube.com/channel/UCl9StMQ79LtEvlrskzjoYbQ">Podcast - Closer to Truth</source><content:encoded><![CDATA[*Could a deeper understanding of physics eventually erase the distinction between consciousness and physical reality?*
+
+Dean Radin assesses what he considers the strongest experimental evidence for psi phenomena and offers his personal estimates for the possibility of conscious quantum AI, virtual immortality, and survival after death.
+
+0:00 Belief in Psi Among Scientists and the Public
+2:10 What Radin Considers the Best Evidence for Psi
+4:32 Psi and the Limits of Today's Physics
+7:03 Fundamental Consciousness and Quantum AI
+8:13 Virtual Immortality and Life After Death
+
+*Dean Radin* is a researcher and author in the field of parapsychology and Chief Scientist at the Institute of Noetic Sciences. His research focuses on consciousness, reported psychic phenomena, and the potential relationship between quantum mechanics, retrocausation, and human experience.
+
+*More from Dean Radin on Closer To Truth:*
+* Closer To Truth: The Podcast: https://www.youtube.com/playlist?list=PLFJr3pJl27pLLkP0kHQKL9nZh35UkgkR_
+* Extrasensory Perception - CTT Interview Series: https://www.youtube.com/playlist?list=PLFJr3pJl27pKCSHFjKOqcgjqgUleVyDAh
+* Closer To Truth contributors: https://closertotruth.com/contributor/dean-radin/
+
+*Subscribe to Closer To Truth:* https://www.youtube.com/@CloserToTruthTV
+
+*Join the Community:*
+* Membership (5,000+ videos): https://closertotruth.com/register/
+* Audio Podcast: https://closertotruth.podbean.com
+* Support the Show: https://closertotruth.com/donate/
+* Official Merchandise: https://www.bonfire.com/store/closertotruth/
+
+*Follow Us:*
+* Facebook: https://www.facebook.com/CloserToTruthTV/
+* Instagram: https://www.instagram.com/closertotruth/
+* TikTok: https://www.tiktok.com/@closertotruthtv
+* X: https://twitter.com/CloserToTruth
+
+Closer To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world’s greatest thinkers exploring humanity’s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers.
+
+#CloserToTruth #Consciousness #DeanRadin #Parapsychology #QuantumAI]]></content:encoded></item><item><title>Joe Rogan Experience #2599 - Lucy Biggers</title><link>https://www.youtube.com/watch?v=BEKh_IK_lMA</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/BEKh_IK_lMA?version=3" length="" type=""/><pubDate>Fri, 18 Dec 2026 18:00:05 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Lucy Biggers is a former climate activist who is now a writer at "The Free Press." Look for her book "Chill: The Encouraging Truth About Climate Change," in Fall 2027. 
+
+https://www.youtube.com/@lucy.biggers
+https://www.thefp.com/w/lucy-biggers
+https://www.simonandschuster.com/books/Chill/Lucy-Biggers/9798902681793
+https://www.lucybiggers.com
 
 Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
 
-50% off your first box at https://thefarmersdog.com/rogan!
+Electrolyte Breakthrough: No artificial sweeteners. Get 25% off at bioptimizers.com/rogan]]></content:encoded></item><item><title>Cooking for other cooks (Interview)</title><link>https://changelog.com/podcast/696</link><author></author><category>podcast</category><enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3" length="" type=""/><pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate><source url="https://changelog.com/podcast">Podcast - Changelog</source><content:encoded><![CDATA[Building dev tools is like cooking for other cooks. It better be good. This week I’m talking with my friend Lucas da Costa, an engineer at Resend and co-founder of Briefer, which Resend acquired. Lucas would take any excuse to write code instead of selling Briefer, and he says all that selling actually made him a better engineer. We cover why he still fixes small bugs by hand, the sixty percent of the work that isn’t writing code, Resend’s headless dashboard for agents, why complexity got too cheap, and his ten laws of project management.Changelog++ members save 8 minutes on this episode because they made the ads disappear. Join today!Parallel – Web infrastructure for AI to search, extract, monitor, and reason over the world’s information.
+WorkOS – WorkOS is building the infrastructure for the AI era. Explore three new product previews: Airlock for secure AI agent permissions, Atlas for deploying AI-built internal apps, and Passport for seamless, passwordless access to work apps. See the announcements, demos, and highlights in the WorkOS init() 2026 recap.
+Deepgram – Speech-to-text, text-to-speech, and voice agent APIs for developers building voice AI applications.
+Fingerprint – Detect threats, AI agents, and bots with device intelligence.
+Fly.io – The home of Changelog.com — Computers for agents, from sandboxes to production. Give your agent its own hardware-isolated Linux computer. Deploy what it builds without changing platforms.
+]]></content:encoded></item><item><title>Joe Rogan Experience #2598 - Dave Smith</title><link>https://www.youtube.com/watch?v=0TmGbz-qYeo</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/0TmGbz-qYeo?version=3" length="" type=""/><pubDate>Thu, 17 Dec 2026 18:00:08 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Dave Smith is a comedian, political commentator, and host of the "Part of the Problem" podcast. He is currently on tour.
 
-Use code ROGAN at https://BlueChew.com  to get 10% OFF + Free Overnight Shipping on your first order.]]></content:encoded></item><item><title>The European Startup Scene</title><link>https://softwareengineeringdaily.com/2026/05/26/the-european-startup-scene/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-european-startup-scene</link><author>SEDaily</author><category>podcast</category><enclosure url="https://traffic.megaphone.fm/SED2332465582.mp3" length="" type=""/><pubDate>Tue, 26 May 2026 09:00:31 +0000</pubDate><source url="http://softwareengineeringdaily.com/category/all-episodes/exclusive-content/podcast/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Europe’s startup ecosystem is maturing rapidly, with companies like Revolut, Lovable, and Legora demonstrating that world-class technology businesses can be built and scaled on the continent. While the US remains the dominant force in venture-backed software as home to the largest markets, the deepest capital pools, and the most ambitious exit culture, a growing number of European founders are choosing to build at home.Edward Keelan is a Partner at Octopus Ventures, one of Europe’s largest and most active venture capital firms, where he has spent over 16 years leading the B2B software and enterprise AI fund. His portfolio spans seed through Series C, with a focus on European founders building in AI, vertical SaaS, and enterprise software. This long-view experience gives him a rare perspective on what it takes to build enduring technology companies in Europe.In this episode, Edward joins Elena Boroda to discuss what separates great founders from the rest, how AI is reshaping the software landscape and threatening established players, the state of the European startup ecosystem and what it needs to compete globally, and what engineers and founders should be thinking about as the industry enters a new era.Elena Boroda focuses on GTM for developer tools and AI startups, with experience in observability and building tools for MCP servers. She is based in Berlin.]]></content:encoded></item><item><title>Inside Just Eat&apos;s AI Lab: Voice Agents &amp; Agentic Commerce</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Inside-Just-Eats-AI-Lab-Voice-Agents--Agentic-Commerce-e3jsob9</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120528681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-25%2F424874650-44100-2-10365a9e74e3c.mp3" length="" type=""/><pubDate>Tue, 26 May 2026 07:05:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[ (Senior Group Product Manager, AI & Robotics) and  (Global Head of Engineering AI & Incubation) from Just Eat Takeaway.com join the MLOps.community to pull back the curtain on how one of Europe's largest food delivery platforms is running an internal innovation engine. From autonomous delivery robots to agentic AI voice assistants, they share what it actually takes to build like a startup inside a 40,000-person company.Inside Just Eat's AI Lab: Voice Agents & Agentic Commerce // MLOps Podcast #377 with Just Eat Takeaway.com's Guthrie Cooper (Senior Group Product Manager, AI & Robotics) and Nidhi Sharma (Global Head of Engineering AI & Incubation)🤖 Delivery Robots — How JET partnered with RIVR and DELIVERS.AI to deploy physical AI ground robots in Zurich, Milton Keynes, and Bristol, and what the first pilots taught the team🧠 AI Incubation at Scale — How Nidhi's team built a dedicated incubation unit to fast-track AI experiments without the red tape of a large enterprise🎙️ AI Voice Assistant — The story behind JET's new voice-first food ordering experience, and the ML challenges of building a conversational concierge at scale🦾 Physical AI vs. Software AI — Why deploying wheeled-legged robots in real cities is fundamentally different from shipping a model update, and the MLOps implications🚀 Corporate Innovation Playbook — The frameworks Guthrie and Nidhi use to move from idea to pilot in weeks, not quarters, inside a large org📦 Innovation as a Platform — How JET is thinking about turning its delivery infrastructure and AI capabilities into a reusable platform for new business lines🔗 Startup Partnerships — What makes a good external innovation partner (vs. building in-house), and how JET evaluates robotics and AI startups for pilots⚡ Agentic AI & Accessibility — How agentic AI is being used to make food ordering genuinely accessible for blind and low-vision usersWhether you're an ML engineer at a large company trying to get AI into production, a product leader navigating corporate innovation, or a startup founder looking to partner with a platform player — this conversation is packed with practical lessons.[00:00] AI Innovation Incubator Strategy[03:16] Everyday Convenience Expansion[07:03] Context Ownership in Ecosystems[17:35] LLM Integration and Discovery[24:02] Whoop Notifications Grievances[33:01] Expanding Beyond Food[48:20] Innovation Lab Failures[51:22] Rory Sutherland's Alchemy[1:03:23] Latency and Conversational Design[1:13:42] Drone Delivery Efficiency#AgenticCommerce #VoiceAI #DroneDelivery]]></content:encoded></item><item><title>Joe Rogan Experience #2505 - Tom Segura</title><link>https://www.youtube.com/watch?v=0eCTMVherxE</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/0eCTMVherxE?version=3" length="" type=""/><pubDate>Mon, 25 May 2026 23:57:11 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Tom Segura is a comedian, actor, author, and restaurateur. He hosts “Your Mom’s House” with his wife, comedian Christina Pazsitzky, and “Two Bears, One Cave” with comedian Bert Kreischer. He is also the owner of Ciccio Bomba, a chain of Italian cafes with three locations in Austin, Texas, and the author of “I’d Like to Play Alone, Please: Essays.” Season two of his series “Bad Thoughts” is streaming on Netflix.
-
-https://www.netflix.com/title/81740857
-https://www.hachettebookgroup.com/titles/tom-segura/id-like-to-play-alone-please/9781538704615/
-https://www.cicciobomba.com
-https://www.youtube.com/@YMHStudios
-https://www.ymhstudios.com
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan]]></content:encoded></item><item><title>The Rise and Fall of the Boleyns</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-rise-and-fall-of-the-boleyns</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6a0c2f64130c794879b8f9ce/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=vFDzTM3ZgvzeoK6uiH70GQ2EL38mG0jThXbCu-1JNeM" length="" type=""/><pubDate>Mon, 25 May 2026 02:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[We trace the extraordinary rise and fall of the House of Boleyn. From humble Norfolk tenant farmers, the Boleyns used everything from wool trading to the diplomatic service to climb to the heights of Tudor power.Novelist and historian Philippa Gregory joins us to explain this family's dizzying ascent, and how their path ultimately led to tragedy, betrayal and execution.Philippa's book is 'Boleyn Traitor'.Produced by Mariana Des Forges and Peta Stamper, and edited by Dougal Patmore.]]></content:encoded></item><item><title>Joe Rogan Experience #2504 - Skylar Grey</title><link>https://www.youtube.com/watch?v=fOTMWZNYg9g</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/fOTMWZNYg9g?version=3" length="" type=""/><pubDate>Fri, 22 May 2026 17:00:02 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Skylar Grey is a Grammy Award-nominated singer, songwriter, and producer. Her new album, “Wasted Potential,” is available now.
-
-https://ffm.to/sg_wastedpotential.OPR
-https://www.youtube.com/@skylargrey
-https://www.skylargreymusic.com
+https://www.youtube.com/@PartOfTheProblem
+https://www.partoftheproblem.com
+https://www.comicdavesmith.com
 
 Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
 
-Get 30% off + 2 free gifts at https://ARMRA.com/rogan]]></content:encoded></item><item><title>Joe Rogan Experience #2503 - Eric Weinstein</title><link>https://www.youtube.com/watch?v=4OKNS5j0lSY</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/4OKNS5j0lSY?version=3" length="" type=""/><pubDate>Thu, 21 May 2026 17:00:28 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Eric Weinstein, PhD, is a mathematician, former managing director of Thiel Capital, and a manager of the Galileo Project research team. He is the originator of the Intellectual Dark Web and creator of Geometric Unity: a proposed geometrically unified theory of fundamental physics.
+Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan
 
-https://www.youtube.com/@EricWeinsteinPhD
-https://www.geometricunity.org
-https://www.eric-weinstein.com
+Try Perplexity Computer now: https://pplx.ai/joerogan]]></content:encoded></item><item><title>Separating Agent Identity From Agent Credentials at the Gateway Layer</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Separating-Agent-Identity-From-Agent-Credentials-at-the-Gateway-Layer-e3u7hnr</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/131368123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439375077-44100-2-f6100a10438908.mp3" length="" type=""/><pubDate>Thu, 17 Dec 2026 14:55:19 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[Every AI agent needs keys to do anything useful, and sooner or later every agent leaks them. Christian Posta, VP and Global Field CTO at Solo.io, joins us fresh from his lightning talk on credential shielding to argue for a simple rule: never give an agent a real credential in the first place.Christian explains credential brokering, the pattern described in the IETF's CB4A draft. The agent gets a dummy key and an identity. A gateway like Agent Gateway checks whether each call is allowed, then swaps in the real token on the way out. We cover how one OAuth flow and a stored refresh token mean the agent doesn't log in again on every call, and why central control over accounts and scopes matters so much to enterprises. There's also a catch nobody can skip: the vault holding all those tokens becomes the keys to the castle.Then we get into Agent Substrate, the sandbox runtime Solo.io has spent five months building with Google. Christian explains why sitting idle is the most common agent pattern, roughly 80 percent by his count. Substrate snapshots an idle agent's entire memory to disk and frees the pod for agents that are actually working. Every agent gets its own microVM and Linux kernel, and the project is aiming for tens or even hundreds of millions of agents on a single Kubernetes cluster.Demetrios Brinkmann: https://www.linkedin.com/in/dpbrinkmChristian Posta: https://www.linkedin.com/in/ceposta[1:55] What is credential brokering[3:00] Dummy keys and the CB4A paper[3:28] The gateway injects the real credential[4:50] Trade offs and central governance[5:46] No re-login on every call[6:40] The vault becomes the target[9:05] Agent Substrate and idle agents[10:29] Snapshotting idle agents out of pods[11:11] MicroVMs and scaling to millions]]></content:encoded></item><item><title>Inside Meta’s Open-Source Build System</title><link>https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/</link><author></author><category>podcast</category><enclosure url="https://media.transistor.fm/28d7c44b/7a20e98e.mp3" length="" type=""/><pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate><source url="https://softwareengineeringdaily.com/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Modern software rarely uses a single programming language. A real project might stitch together Rust, C++, Python, and more, and each language arrives with its own build tool that knows nothing about the others. Once a codebase grows large enough, getting all of those pieces to compile together quickly and reliably becomes a challenge.Buck2 is Meta’s open-source polyglot build system, and it pairs a fast core written in Rust with build rules written in Starlark, which is a deterministic dialect of Python. Its defining idea is a clean separation between that core engine, which handles the dependency graph, caching, and remote execution, and the language-specific rules that sit on top. That split is what lets the core maintain speed while new languages are added and composed together.Neil Mitchell is a programmer at Meta, where he develops Buck2. In this episode, Neil joins Kevin Ball to talk about Buck2’s core architecture of a Rust engine paired with Starlark rules, how it models builds as fine-grained target and action graphs for fast incremental rebuilds, how remote execution and near-total caching make huge parallel builds possible, and the practical question of how users should decide if Buck2 is a good fit for their project.sponsor@softwareengineeringdaily.com]]></content:encoded></item><item><title>The Secrets and Scandals of Hampton Court Palace with Lucy Worsley</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-secrets-and-scandals-of-hampton-court-palace-with-lucy-w</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6b12d0114444241db13845d1/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=HFG5IGqpwfT9TGpP4CQgvAtDHHsv1FgRKsmpO9IRhw4" length="" type=""/><pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Behind the walls of Henry VIII's magnificent Hampton Court Palace lay a world of royal scandal, intrigue and tragedy. Once the pleasure palace of his Tudor court, its grand halls, bustling kitchens and hidden chambers witnessed some of the most intimate and turbulent moments in British history.Dan is joined by historian and broadcaster Lucy Worsley, who once lived within the palace as Chief Curator at Historic Royal Palaces, to uncover the secrets of Henry VIII’s court. In her new book , Lucy reveals the messy, scandalous and deeply human lives of the Tudor monarchy, as well as the lives of other great monarchs.Produced by Mariana Des Forges and Georgie Turner, edited by Matthew Wilson and Dougal Patmore.Dan Snow's History Hit is a History Hit podcast.History Hit is part of Little Dot Studios, a Certified B Corp™.]]></content:encoded></item><item><title>Joe Rogan Experience #2597 - Timothy Alberino</title><link>https://www.youtube.com/watch?v=N89O4mRcFa0</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/N89O4mRcFa0?version=3" length="" type=""/><pubDate>Wed, 16 Dec 2026 18:00:26 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Timothy Alberino is an author, lecturer, and explorer. "The Book of Giants, the Book of Jubilees, and the Genesis Apocryphon," a new book featuring an introduction and commentary by Alberino, is available now.
 
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+https://www.youtube.com/@TimothyAlberino
+https://www.thealberinoanalysis.com
+https://www.timothyalberino.com]]></content:encoded></item><item><title>Let Detail sweat the details (Interview)</title><link>https://changelog.com/podcast/695</link><author></author><category>podcast</category><enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3" length="" type=""/><pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate><source url="https://changelog.com/podcast">Podcast - Changelog</source><content:encoded><![CDATA[It’s fun to vibe code. It’s not fun to vibe debug. This week I’m talking with Dan Robinson, founder of Detail and former CTO of Heap, about the part that comes after: the bugs. Detail grinds on your codebase every night and sends you fixes for the bugs you’ll actually care about. We cover the three years of ideas that didn’t land before an accidental bug finder became the product, why picking bugs is more like Netflix than Claude Code, running on open models and the cheapest compute on the planet, and why Dan says most of his ideas were stupid.Changelog++ members save 9 minutes on this episode because they made the ads disappear. Join today!Parallel – Web infrastructure for AI to search, extract, monitor, and reason over the world’s information.
+Coder.com – Secure environments where devs and agents work in parallel. Open by design. Secure by default.
+ClickHouse Observability – Fully managed observability for SREs and their agents. Send OpenTelemetry to a managed OTLP endpoint; ClickHouse runs ingestion, schema, scaling. Full-fidelity logs, metrics and traces (no sampling), no separate cardinality charge. Public beta: $0.10/GB logs and traces, $0.05 per million metric points (half of standard), 30-day retention.
+Fingerprint – Detect threats, AI agents, and bots with device intelligence.
+Fly.io – The home of Changelog.com — Computers for agents, from sandboxes to production. Give your agent its own hardware-isolated Linux computer. Deploy what it builds without changing platforms.
+]]></content:encoded></item><item><title>Joe Rogan Experience #2596 - William Shatner</title><link>https://www.youtube.com/watch?v=pnnw0oOLBJU</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/pnnw0oOLBJU?version=3" length="" type=""/><pubDate>Tue, 15 Dec 2026 18:00:08 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[William Shatner is an Emmy and Golden Globe Award-winning actor, author, and musician best known for his role as Captain James T. Kirk on "Star Trek," as well as for his leading roles on "T.J. Hooker" and "Boston Legal." More recently, Shatner produced the documentary "The Sixty-Year Mission: How Star Trek Changed Television and the World," recorded a new album, "What the F is Heavy Metal," with his band The *ckers, and authored a new book, "Wisdom and Worries."
 
-Visit https://squarespace.com/ROGAN to save 10% off your first purchase of a website or domain.
 
-MANSCAPED® 15% OFF your entire order. Visit https://manscaped.com/joeroganexperience]]></content:encoded></item><item><title>React Native at Scale</title><link>https://softwareengineeringdaily.com/2026/05/21/react-native-at-scale/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=react-native-at-scale</link><author>SEDaily</author><category>podcast</category><enclosure url="https://traffic.megaphone.fm/SED7858608513.mp3" length="" type=""/><pubDate>Thu, 21 May 2026 09:00:46 +0000</pubDate><source url="http://softwareengineeringdaily.com/category/all-episodes/exclusive-content/podcast/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[React Native is an open source framework developed by Meta that allows engineers to build mobile applications for both iOS and Android using a single JavaScript codebase. The framework bridges the gap between web development and native mobile, which lets teams ship to both platforms simultaneously without sacrificing the look and feel of a truly native app.Manjiri Moghe is a Staff Software Engineer at Coinbase, where she has spent five years building and scaling one of the world’s most demanding React Native applications. Her work spans performance optimization, reliability engineering, and the developer tooling that keeps large engineering teams moving quickly without sacrificing quality.In this episode, Manjiri joins Josh Goldberg to discuss why React Native has become the framework of choice for high-velocity mobile teams, how Coinbase measures app health, how to handle data fetching and loading in production, how AI coding agents are changing the day-to-day workflow for mobile engineers, and more.Josh Goldberg is an independent full time open source developer in the TypeScript ecosystem. He works on projects that help developers write better TypeScript more easily, most notably on typescript-eslint: the tooling that enables ESLint and Prettier to run on TypeScript code. Josh regularly contributes to open source projects in the ecosystem such as ESLint and TypeScript. Josh is a Microsoft MVP for developer technologies and the author of the acclaimed Learning TypeScript (O’Reilly), a cherished resource for any developer seeking to learn TypeScript without any prior experience outside of JavaScript. Josh regularly presents talks and workshops at bootcamps, conferences, and meetups to share knowledge on TypeScript, static analysis, open source, and general frontend and web development.]]></content:encoded></item><item><title>Anglo-Saxons vs Vikings: The Battle That Gave Birth To England</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-battle-of-brunanburh</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6a0b2704130c794879b8f9cd/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=8tRXppR-X5U_Em8QL8mQikrmHNmtdi4kW-QKI5yi2n8" length="" type=""/><pubDate>Thu, 21 May 2026 02:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Dan explains the Battle of Brunanburh, an epic clash that decided the fate of the British Isles. On one side, the Anglo-Saxon forces of King Æthelstan, fighting for his vision for a unified England; on the other, a massive ‘anti-Wessex’ coalition of Vikings, Scots and Celts, determined to stop the English project from taking hold.Today, we explore the high-stakes diplomacy that led to this point, hear how this savage battle played out, and dig into its consequences for the modern UK.Written and produced by Dan Snow, and edited by Dougal Patmore.]]></content:encoded></item><item><title>Joe Rogan Experience #2502 - David Paulides</title><link>https://www.youtube.com/watch?v=_UduwgMDR-0</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/_UduwgMDR-0?version=3" length="" type=""/><pubDate>Wed, 20 May 2026 17:00:47 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[David Paulides is a writer, investigator, filmmaker, and former law enforcement officer. He is the author of the “Missing 411” series, which explores unexplained disappearances in North American wilderness and national parks, as well as several books about Bigfoot. His latest films, “American Sasquatch” and “Missing 411: National Parks - Washington State,” are available on most streaming platforms.
-
-https://www.youtube.com/@canammissingproject
-https://www.canammissing.com
-https://www.davidpaulides.com
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-Try ZipRecruiter FOR FREE at https://ziprecruiter.com/rogan
-
-Get Visible for just $20/mo for 1 year. Use code FRESHSTART. Switch & see terms at  https://www.visible.com]]></content:encoded></item><item><title>Joe Rogan Experience #2501 - Marc Andreessen</title><link>https://www.youtube.com/watch?v=PHQvb10vKyk</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/PHQvb10vKyk?version=3" length="" type=""/><pubDate>Tue, 19 May 2026 17:00:34 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Marc Andreessen is a co-founder and general partner at the venture capital firm Andreessen Horowitz, co-creator of the Mosaic internet browser and co-founder of Netscape, and author of “The Techno-Optimist Manifesto.”
-
-https://www.youtube.com/@a16z
-https://pmarca.substack.com
-https://a16z.com/the-techno-optimist-manifesto/
-https://www.a16z.com
+https://www.trek60.com
+https://openroadmedia.com/ebook/wisdom-and-worries/9798337211534
+https://cleorecs.com/collections/william-shatner
+https://www.youtube.com/@theshatnerproject
+https://www.williamshatner.com
 
 Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
 
-Great Coffee, Great Mission – Black Rifle Coffee is America’s Coffee. Visit https://blackriflecoffee.com/joerogan today to get 30% off your next order.]]></content:encoded></item><item><title>Autonomous Agents at Work: From OpenClaw Hype to Enterprise Reality</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Autonomous-Agents-at-Work-From-OpenClaw-Hype-to-Enterprise-Reality-e3jj7u3</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/120216963/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F424456257-44100-2-d636e656a7239.mp3" length="" type=""/><pubDate>Tue, 19 May 2026 17:00:00 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[ is a Managing Director - AI Managed Services at PwC, specializing in enterprise AI transformation — helping large organizations move from AI experimentation to production operating models. In this episode with Demetrios, Pramod breaks down exactly what the OpenClaw wave means for enterprises, and the control frameworks PwC uses before a single agent touches production.Huge thanks to ⁠PwC⁠ for supporting this episode!Autonomous Agents at Work: From OpenClaw Hype to Enterprise Reality // MLOps Podcast #378 with Pramod Krishnan, Managing Director - AI Managed Services at PwC US.🔑 OpenClaw & the Agentic Hype Cycle — Why the fastest-growing open-source agent project in history (190K+ GitHub stars in weeks) is a forcing function for enterprise AI governance, and what most organizations are getting wrong.🏗️ 3-Tier Work Classification — Pramod's framework for categorizing any agentic task as reversible, sensitive, or consequential — and how the approval gates, controls, and blast radius differ for each tier.🛡️ The Guardrails Stack — A concrete list of non-negotiable guardrails: allow-listed tool calls, prompt injection defense, credential protection, toxic output filtering, and more — straight from PwC's production deployments.🔍 5-Part Auditability Framework — How to make AI agents truly auditable across quality (LLM-as-judge), performance, safety, cost, and security — and why OpenTelemetry alone isn't enough.💰 Agent Cost & ROI Tracking — Why successfully deployed agents are generating the hardest financial measurement problems enterprises have ever faced, and what a real cost-tracking architecture looks like.🔒 Agent Security in Depth — From API key harvesting attacks to credential leakage to malicious actor scenarios: what security controls PwC requires before any agent goes live.⚙️ The Minimum Control Stack — The non-negotiables Pramod would walk in with on a Monday before clearing any agent for production: what they are, why they matter, and how to implement them.🔄 Human-in-the-Loop Design — The difference between "human in the loop" (approves every action) and "human on the loop" (monitors and intervenes) — and how to choose the right pattern based on consequence level.🤝 AI as a Force Multiplier — How Pramod thinks about AI ownership, intellectual authorship, and making sure humans remain deliberate and responsible even as agents accelerate output.This episode is essential for ML engineers, platform architects, CIOs, and AI product managers who are moving beyond demos into real enterprise agentic deployments.[02:04] AI System Failures[08:01] Agent Decision Tracing[13:07] Agent Design Tension[16:21] Agent Control Stack Essentials[20:20] LLM Cost and FinOps[26:16] Agent Attack Surfaces[30:00] Tools as Attack Vectors[33:47] Human in the Loop[37:00] AI Ownership and Accountability[41:42] Wrap up. Shoutout to Pramod and PwC!]]></content:encoded></item><item><title>Formal Methods as Agent Guardrails</title><link>https://softwareengineeringdaily.com/2026/05/19/formal-methods-as-agent-guardrails/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=formal-methods-as-agent-guardrails</link><author>SEDaily</author><category>podcast</category><enclosure url="https://traffic.megaphone.fm/SED7612465635.mp3" length="" type=""/><pubDate>Tue, 19 May 2026 09:00:29 +0000</pubDate><source url="http://softwareengineeringdaily.com/category/all-episodes/exclusive-content/podcast/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Formal methods are a branch of mathematics and computer science focused on proving the correctness of systems, and they have long promised a more rigorous foundation for software. However, their complexity has kept them confined to a small community of specialists. That is now changing as agentic AI systems take on increasingly autonomous roles. The question of how to define, enforce, and verify what those agents are allowed to do has become urgent, and automated reasoning is emerging as a critical part of the answer.Byron Cook is a VP and Distinguished Scientist at AWS, a professor at University College London, and a program manager at DARPA. He founded the Automated Reasoning Group at AWS over a decade ago, where his team built the foundations behind products like IAM Access Analyzer, VPC Reachability Analyzer, and Bedrock Guardrails.In this episode, Byron joins Sean Falconer to discuss how automated reasoning works and why it scales so well with AI, the rise of neurosymbolic approaches that combine formal logic with large language models, what it means to formally specify agent behavior using temporal logic, and why the convergence of agentic AI and formal methods may represent one of the most significant shifts in how software is built and verified.]]></content:encoded></item><item><title>The Rise and Fall of Venice</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-rise-and-fall-of-venice</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6a07254045cfed9a1787a396/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=yeVdIkwwcvfD7QdypXOeKmezepWr8dlImecsB-WDbOc" length="" type=""/><pubDate>Mon, 18 May 2026 02:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Venice was the impossible city that rose from mudflats to become a medieval superpower. Venice dominated Mediterranean trade through its vast navy, revolutionary shipyards, and strategic position between East and West. From the glass furnaces of Murano to the spice-laden ships crowding its ports, Dan is joined by historian and author Roger Crowley to explore how Venice became the commercial powerhouse of medieval Europe and why this extraordinary city-state was pushed into decline by the Ottomans, before finally falling to Napoleon Bonaparte in 1797.Roger's book is called ''.Produced by Mariana Des Forges and edited by Dougal Patmore.]]></content:encoded></item><item><title>MCP on Code Mode (Interview)</title><link>https://changelog.com/podcast/681</link><author></author><category>podcast</category><enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/681/the-changelog-681.mp3" length="" type=""/><pubDate>Fri, 15 May 2026 21:00:00 +0000</pubDate><source url="https://changelog.com/podcast">Podcast - Changelog</source><content:encoded><![CDATA[This week I’m talking with Matt Carey about Code Mode and how most of us have been thinking about MCP all wrong. Matt works on the Agents SDK and MCP at Cloudflare — we discuss how server-side Code Mode lets one MCP server expose all ~2,500 Cloudflare API endpoints in about 1,000 tokens of context, the dynamic Worker loader that runs model-written code safely in a V8 isolate, Matt’s own workflow with Claude, where memory fits into the future of agents, and his Zaggy git wrapper that keeps agents from force-pushing his repos.Changelog++ members save 9 minutes on this episode because they made the ads disappear. Join today!Coder.com – Secure environments where devs and agents work in parallel. Open by design. Secure by default.
-Tailscale –  Easy, secure, identity-based access to anything. Tailscale deploys quickly and enables Zero Trust access to any resource on your network. From CI/CD runners across multi-cloud environments, to SaaS tools and infrastructure, Tailscale connects it all, seamlessly.
-RWX – CI/CD platform for high velocity teams. When agents help developers write code in minutes, validation becomes your bottleneck. RWX gives agents programmatic control, sub-second cached builds, and semantic outputs they can act on. No commit required. Just iterate until CI passes, then push.
-Fly.io – The home of Changelog.com — Deploy your apps close to your users — global Anycast load-balancing, zero-configuration private networking, hardware isolation, and instant WireGuard VPN connections. Push-button deployments that scale to thousands of instances. Check out the speedrun to get started in minutes.
-MCP and code-mode referencesAgent memory and personal AIHomelab and infrastructure]]></content:encoded></item></channel></rss>
+Switch today at https://www.Visible.com for just $19/mo for one year on the Visible plan with promo code HOLIDAYHACK. Or get the premium Visible+ Pro plan and save $10 on your first month with code ROGAN.]]></content:encoded></item><item><title>Python 3.15 and the Future of the Language</title><link>https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/</link><author></author><category>podcast</category><enclosure url="https://media.transistor.fm/aa7e8945/bff0c668.mp3" length="" type=""/><pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate><source url="https://softwareengineeringdaily.com/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Python is the most popular programming language in the world, which means each new release touches millions of developers and codebases. The latest release is version 3.15, and it brings big improvements across usability, performance, and modernization. Headlining the release are lazy imports, which defer loading a module until it’s first used to cut startup time. Two long-requested conveniences also graduate into the language itself: a built-in frozendict immutable dictionary and a proper sentinel type. Under the hood, 3.15 pushes further on performance and profiling, extends free-threading support, and even reverses course by rolling back the incremental garbage collector introduced in 3.14 after it caused problems in production.Łukasz Langa is a core developer of the Python interpreter and standard library, and he’s a software engineer on the Python Language team at Meta. He returns to the show with Sean Falconer to discuss what changed between 3.14 and 3.15, why the incremental garbage collector was rolled back, the uncertain future of the JIT, where free threading adoption stands, and how the rise of AI-generated code is reshaping both how Python is written and how the open source project itself is maintained.]]></content:encoded></item><item><title>Signed Mandates and Delegated Authority Inside AP2</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/Signed-Mandates-and-Delegated-Authority-Inside-AP2-e3u0ulv</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/131151999/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439374592-44100-2-c56e0fbae039a8.mp3" length="" type=""/><pubDate>Mon, 14 Dec 2026 16:56:47 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[ didn't set out to become "the protocols guy." He helped get A2A off the ground and pushed MCP adoption inside Google, and now he works across the whole alphabet of agent standards. He's a Senior Product Manager on Google Cloud's Agent Platform and sits on the Agentic AI Foundation's technical committee. He'll also apologize, half joking, for every confusing acronym along the way.We recorded this at the end of a long conference livestream, and it takes the stack one protocol at a time. Alan explains why A2UI ships UI as config instead of text, pixels, or on-the-fly HTML. That lets an agent build a screen for the moment out of your own design system's components, on phones, watches, VR headsets and car dashboards, which is different from the iframe approach of MCP Apps. Then he draws on six years in Google Payments to explain AP2 as delegated user authority. That's the mandate you sign with a thumbprint so an agent can act while you're away. He contrasts it with UCP, the shopping building blocks (carts, inventory, shipping options) that run over MCP and A2A and already work on Google.We also cover why approving the same agent purchase five times is broken, where WebMCP and the Chrome team fit in, and why agreeing on shared conventions is harder than it sounds, even when everyone involved is smart and acting in good faith.[1:10] Meet Alan and the AAIF technical committee[1:59] Betting on agent standards[2:29] Becoming the protocols guy[4:46] A2UI vs MCP Apps and iframes[5:35] Component catalogs as contracts[6:11] Config instead of text pixels or HTML[7:01] AP2 and delegated authority[7:51] Agent approvals with 1Password[8:31] Human present vs human not present[9:50] UCP and strategic vs tactical protocols[11:25] WebMCP and the Chrome team[11:51] Why protocols need good faith[12:37] Conference highlights and wrap-up]]></content:encoded></item><item><title>The Scandalous Life of Lord Nelson</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/the-scandalous-life-of-lord-nelson</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6b1296fdc67dfb838071a1a1/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=sDL53qWgwu-1ZhR1EUWvEgAOpOte62YDy6Y4TM1KHHY" length="" type=""/><pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Lord Nelson- Britain's greatest naval commander and one half of Georgian England’s most notorious love affairs. Behind the celebrated public image of Nelson was a scandalous private life. His passionate affair with Lady Emma Hamilton, conducted whilst both were married, captivated and scandalised Georgian society. But Emma was a remarkable figure in her own right. Born into poverty, she rose through the ranks of society to become a celebrated beauty, an artist’s muse, a performer and an influential figure at the Neapolitan royal court.Dan is joined by historian and host of Betwixt the Sheets, Dr Kate Lister, to explore this extraordinary love affair, the unconventional ménage à trois that shocked Georgian England and the fascinating woman at its heart.Dan Snow's History Hit is a History Hit podcast.History Hit is part of Little Dot Studios, a Certified B Corp™.]]></content:encoded></item><item><title>JRE MMA Show #190 with Arman Tsarukyan</title><link>https://www.youtube.com/watch?v=zBhEoGRhM0s</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/zBhEoGRhM0s?version=3" length="" type=""/><pubDate>Fri, 11 Dec 2026 18:00:10 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Joe sits down with Arman Tsarukyan, a professional mixed martial artist currently competing in the UFC's lightweight division.
+
+https://www.youtube.com/@ArmanTsarukyanOfficial
+https://www.ufc.com/athlete/arman-tsarukyan
+https://www.armanufc.com
+
+Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+
+Don’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my promo code ROGAN.
+
+This video is sponsored by BetterHelp. Visit BetterHelp.com/JRE]]></content:encoded></item><item><title>Joe Rogan Experience #2595 - Jessica Jackson &amp; Josh Dubin</title><link>https://www.youtube.com/watch?v=3SgEFvDzIxs</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/3SgEFvDzIxs?version=3" length="" type=""/><pubDate>Thu, 10 Dec 2026 18:00:02 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing America's incarceration rate. She was the youngest mayor of the city of Mill Valley.
+
+https://reformalliance.com/
+
+Josh Dubin is the executive director of the Perlmutter Center for Legal Justice, a criminal justice reform advocate, lawyer, and writer.
+
+https://www.theperlmutterfoundation.org/legal-justice
+
+Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+
+Visit www.squarespace.com/ROGAN to save 10% off your first purchase of a website or domain.
+
+Use code ROGAN at https://BlueChew.com to get 10% OFF + Free Overnight Shipping on your first order.]]></content:encoded></item><item><title>SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale</title><link>https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/</link><author></author><category>podcast</category><enclosure url="https://media.transistor.fm/8eaf8f30/86410b21.mp3" length="" type=""/><pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate><source url="https://softwareengineeringdaily.com/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[SED News is a monthly podcast from Software Engineering Daily where hosts Gregor Vand and Sean Falconer break down the biggest stories shaping software engineering, Silicon Valley, and the broader tech industry.In this episode, Gregor and Sean discuss Jensen Huang’s brief resignation and rapid reinstatement as CEO of NVIDIA, and what it says about succession planning and governance at one of tech’s most important companies. They also cover Anthropic’s IPO and its early pop and slide below the offer price, a major Microsoft outage where responders traded more than 11,000 messages while diagnostic data sat scattered across fragmented internal systems, and a run of big acquisitions.The main topic examines Git at agent scale. As AI agents commit code around the clock, the tools built for human-speed development are starting to buckle. Gregor and Sean compare Anthropic’s decision to replace Git entirely with an internal system called Scion against OpenAI’s approach of keeping the Git protocol and rebuilding the server side with a system called Pando, and consider what other human-scale infrastructure, from databases to CI to API rate limits, will need rethinking next.As always, the episode wraps up with a few standout Hacker News threads, including an AI model that beat Google’s code golf record, a site of professionally recorded button sounds, Doom running on a 3D printer, and a workaround for iOS Safari’s 60 frames per second limit.sponsor@softwareengineeringdaily.com]]></content:encoded></item><item><title>The Viking Invasion of Ireland</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/vikings-in-ireland</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6b08143dda976410656d4ff8/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=lqQ3FGGMMgrUIKN0dm17T0VgS0s6ga2welwgKnj6uUI" length="" type=""/><pubDate>Thu, 10 Dec 2026 03:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[Dan Snow's History Hit podcast is going on tour in Spring 2027! More info and tickets at www.fane.co.uk/dan-snow. In 795 AD, Viking longships appeared off the coast of Ireland, heralding the beginning of centuries of raids, conquest and alliances that would transform the island forever.From ruthless Viking warlords and the rise of Dublin as a Norse stronghold to the legendary Irish High King Brian Boru - whose story may be more complicated than it first appears - Dan is joined by historian James Hawes, author of The Shortest History of Ireland, to trace the Viking invasions of Ireland and the struggle for power that culminated in one of the most dramatic clashes in Irish history: the Battle of Clontarf.Produced by James Hickmann, Georgie Turner and edited by Matthew Wilson and Dougal Patmore.Dan Snow's History Hit is a History Hit podcast.History Hit is part of Little Dot Studios, a Certified B Corp™.]]></content:encoded></item><item><title>Joe Rogan Experience #2594 - Luke Reagan</title><link>https://www.youtube.com/watch?v=l_bK8d5cq-Y</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/l_bK8d5cq-Y?version=3" length="" type=""/><pubDate>Wed, 9 Dec 2026 18:00:28 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Luke "Caverns" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel.
+
+http://www.youtube.com/@lukecaverns
+https://luke-caverns-shop.fourthwall.com
+
+Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+
+Don’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my promo code ROGAN.
+
+Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan]]></content:encoded></item><item><title>Joe Rogan Experience #2593 - Dave Stewart</title><link>https://www.youtube.com/watch?v=bS7CtHGEGjc</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/bS7CtHGEGjc?version=3" length="" type=""/><pubDate>Tue, 8 Dec 2026 18:00:20 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock & Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Award winner, Stewart has sold more than 100 million albums worldwide and co-wrote and produced the iconic hit "Sweet Dreams (Are Made of This)." His new album, "The Way It Was Back Then," is available now.
+
+https://open.spotify.com/artist/7gcCQIlkkfbul5Mt0jBQkg
+https://www.youtube.com/@DaveStewartOfficial
+https://thisisrare.com
+https://davestewartent.com
+
+Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+
+Electrolyte Breakthrough: No artificial sweeteners. Get 25% off at https://bioptimizers.com/rogan
+
+Great Coffee, Great Mission – Black Rifle Coffee is America’s Coffee. Visit blackriflecoffee.com/joerogan today to get 30% off your next order.]]></content:encoded></item><item><title>Iroh and Rethinking the Networking Stack</title><link>https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/</link><author></author><category>podcast</category><enclosure url="https://media.transistor.fm/2bf28568/160ae0a4.mp3" length="" type=""/><pubDate>Tue, 8 Dec 2026 10:00:00 +0000</pubDate><source url="https://softwareengineeringdaily.com/">Podcast - Software Engineering Daily</source><content:encoded><![CDATA[Getting software to communicate across a network is a persistent frustration of building applications. Even a simple app is often hard to make reachable, requiring you to deal with IP addresses, DNS, certificates, and servers that must stay online indefinitely. Anyone who has built a web app knows the feeling of getting it working on localhost, then facing the real work of assigning a public address, keeping a server running, and wiring together the infrastructure that lets anyone else connect. As AI tools let more people build more software faster, the gap between building something and connecting it has only grown more glaring.Iroh is an open source networking library that aims to close that gap by letting applications dial public keys instead of IP addresses. Each endpoint declares its own cryptographic identity, and Iroh handles the messy realities underneath. It’s built on QUIC and written in Rust, and it’s designed to run on both low and high performance hardware. The networking intelligence lives directly in the app, so software can talk to another device anywhere in the world without a server sitting in the middle.Brendan O’Brien is the co-founder of Number Zero, which develops Iroh, and he’s a longtime builder in peer-to-peer networking. In this episode, Brendan joins Kevin Ball to talk about Iroh, why today’s networking model forces so much manual coordination, how dialing public keys changes the mental model for developers, and much more.]]></content:encoded></item><item><title>Official Aftermovie code.talks 2026 Hamburg</title><link>https://www.youtube.com/watch?v=5p6RmUw37Vc</link><author>code.talks (ehem. Developer Conference)</author><category>podcast</category><enclosure url="https://www.youtube.com/v/5p6RmUw37Vc?version=3" length="" type=""/><pubDate>Tue, 8 Dec 2026 09:24:40 +0000</pubDate><source url="https://www.youtube.com/channel/UCfuj1MM5p37CRzWYPv_PsWA">Podcast - CodeTalks</source><content:encoded><![CDATA[Official Aftermovie code.talks 2026 Hamburg]]></content:encoded></item><item><title>Official Aftermovie code.talks | Tech Leaders Dinner 2026</title><link>https://www.youtube.com/watch?v=Vo_28RA2-xM</link><author>code.talks (ehem. Developer Conference)</author><category>podcast</category><enclosure url="https://www.youtube.com/v/Vo_28RA2-xM?version=3" length="" type=""/><pubDate>Tue, 8 Dec 2026 09:23:58 +0000</pubDate><source url="https://www.youtube.com/channel/UCfuj1MM5p37CRzWYPv_PsWA">Podcast - CodeTalks</source><content:encoded><![CDATA[Official Aftermovie code.talks | Tech Leaders Dinner 2026]]></content:encoded></item><item><title>Official Aftermovie alphalist CTO Summit 2026 Hamburg</title><link>https://www.youtube.com/watch?v=93495kLM5xE</link><author>code.talks (ehem. Developer Conference)</author><category>podcast</category><enclosure url="https://www.youtube.com/v/93495kLM5xE?version=3" length="" type=""/><pubDate>Tue, 8 Dec 2026 09:22:43 +0000</pubDate><source url="https://www.youtube.com/channel/UCfuj1MM5p37CRzWYPv_PsWA">Podcast - CodeTalks</source><content:encoded><![CDATA[Official Aftermovie alphalist CTO Summit 2026 Hamburg]]></content:encoded></item><item><title>A Host Syscall That Forks Guest Memory Without A Trip To Disk</title><link>https://podcasters.spotify.com/pod/show/mlops/episodes/A-Host-Syscall-That-Forks-Guest-Memory-Without-A-Trip-To-Disk-e3tntkm</link><author>Demetrios</author><category>podcast</category><enclosure url="https://anchor.fm/s/174cb1b8/podcast/play/130856022/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438652136-44100-2-69964fb71a17c8.mp3" length="" type=""/><pubDate>Mon, 7 Dec 2026 16:26:11 +0000</pubDate><source url="https://mlops.community/">Podcast - MLOps</source><content:encoded><![CDATA[The industry calls them agent sandboxes. , Co-founder and CTO of boxd, calls them what they are: Linux computers. He has spent more than two years rebuilding the stack underneath them so they start, fork, and move faster than seems possible.We start at the lowest level. boxd doesn't boot Linux anymore. It restores a VM that was booted and snapshotted earlier. That creates a strange problem: every clone wakes up with the same network identity and the same kernel randomness, so two machines could generate matching SSH keys. Laurentiu explains how a non-maskable interrupt prompts their custom guest kernel to reseed itself. He also covers a new syscall, import_cow_range, that forks a running VM with its memory about as fast as forking a process, and live migration over RDMA that moves a running machine to another host to patch kernel CVEs without dropping a connection.Then we move up the stack. A patched guest kernel notices when your app calls bind or listen and sets up the proxy before you open the URL. Claude Code, Codex, and OpenCode logins stay in sync across every machine. A Rust build that takes 30 minutes from scratch finishes in under three when CI forks a warm machine built that morning. Along the way: integrations and automations that run outside the VM, a composable runtime with plugins at every layer, shared data over NFS, copy-on-write storage you pay for once, why persistent disks beat immutable file systems for agents, and building fences instead of jails. We end with personal software that lives where it was built, and an idea borrowed from Smalltalk: fork production the instant it crashes and let an agent explore the live state.[0:59] Not a sandbox, just a Linux computer[1:56] Skipping the Linux boot entirely[2:25] The kernel that reports your ports[3:03] Forking memory with a custom syscall[4:04] Giving every clone a fresh identity[5:19] Lazy TLS and Raft fast paths[7:04] Live migration with zero dropped connections[9:58] Synced logins and agents that fork themselves[13:37] Rust CI from 30 minutes to 3[15:25] Integrations and the lock-in hot take[18:06] Shared data and copy-on-write forks[21:47] Persistent disks and fences, not jails[24:53] Personal software that lives in a VM[28:19] Fork on crash Smalltalk style]]></content:encoded></item><item><title>Dutch Armada: The Last Invasion of England</title><link>https://shows.acast.com/dansnowshistoryhit/episodes/dutch-armada-the-last-invasion-of-england</link><author></author><category>podcast</category><enclosure url="https://sphinx.acast.com/p/acast/s/dansnowshistoryhit/e/6b0fe4ceb0dda5c66c40d503/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=8C38rATDFztqN-9qQqe_uwj198suUqfDo0Z6xIbZXAY" length="" type=""/><pubDate>Mon, 7 Dec 2026 03:00:00 +0000</pubDate><source url="https://www.historyhit.com/podcasts/">Podcast - HistoryHit</source><content:encoded><![CDATA[History remembers 1688 as the ‘Glorious Revolution’; a polite, bloodless invitation for Protestant dual monarchs to overthrow the Catholic king of England. But in reality, it was a massive, audacious invasion of conquest. A fleet larger than the Spanish Armada, ferrying an army of thousands to occupy London and seize the throne.Dan Snow is joined by Arthur der Weduwen, author of ‘The Last Invasion of England’, to explain how one of history’s greatest propaganda coups reshaped Britain and launched a global superpower.Produced by James Hickmann and Dougal Patmore. Edited by Dougal Patmore.Dan Snow's History Hit is a History Hit podcast.History Hit is part of Little Dot Studios, a Certified B Corp™.]]></content:encoded></item><item><title>Joe Rogan Experience #2592 - Taylor McMahon</title><link>https://www.youtube.com/watch?v=DvsrZqYxJBM</link><author>PowerfulJRE</author><category>podcast</category><enclosure url="https://www.youtube.com/v/DvsrZqYxJBM?version=3" length="" type=""/><pubDate>Fri, 4 Dec 2026 18:00:16 +0000</pubDate><source url="https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ">Podcast - Joe Rogan</source><content:encoded><![CDATA[Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.
+
+https://www.youtube.com/@tayjmcm  
+https://www.tayjmcm.com
+
+Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+
+Don’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my promo code ROGAN.
+
+Visit www.squarespace.com/ROGAN to save 10% off your first purchase of a website or domain.]]></content:encoded></item><item><title>My wife made me build this (Interview)</title><link>https://changelog.com/podcast/694</link><author></author><category>podcast</category><enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3" length="" type=""/><pubDate>Thu, 3 Dec 2026 20:00:00 +0000</pubDate><source url="https://changelog.com/podcast">Podcast - Changelog</source><content:encoded><![CDATA[John Nunemaker’s wife asked for a better sign-up tool at a cat cafe. He typed what she needed into his phone, and by the time they got home, it worked. My friend John is back. He runs almost everything through Codex now, even being on call from his phone. We get into why AI multiplies the taste you already have, why I think context is the new UI, and why secrets should work like leases. John tells me about a review loop that ran for six hours and wrote two thousand extra lines of code, and why clear is kind, to agents and people alike.Changelog++ members save 11 minutes on this episode because they made the ads disappear. Join today!ClickHouse Observability – Fully managed observability for SREs and their agents. Send OpenTelemetry to a managed OTLP endpoint; ClickHouse runs ingestion, schema, scaling. Full-fidelity logs, metrics and traces (no sampling), no separate cardinality charge. Public beta: $0.10/GB logs and traces, $0.05 per million metric points (half of standard), 30-day retention.
+Coder.com – Secure environments where devs and agents work in parallel. Open by design. Secure by default.
+Fingerprint – Detect threats, AI agents, and bots with device intelligence.
+Parallel – Web infrastructure for AI to search, extract, monitor, and reason over the world’s information.
+Fly.io – The home of Changelog.com — Computers for agents, from sandboxes to production. Give your agent its own hardware-isolated Linux computer. Deploy what it builds without changing platforms.
+]]></content:encoded></item></channel></rss>
